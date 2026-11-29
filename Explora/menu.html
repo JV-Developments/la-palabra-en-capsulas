@@ -55,7 +55,7 @@ body {
 
 /* SELECTOR DE IDIOMAS */
 .language-bar {
-  direction: ltr;
+  direction: ltr; /* El selector conserva siempre el mismo orden visual */
   width: 100%;
   display: flex;
   justify-content: center;
@@ -68,8 +68,6 @@ body {
 }
 
 .lang-link {
-  direction: ltr;
-  unicode-bidi: isolate;
   padding: 0;
   border: 0;
   background: transparent;
@@ -231,8 +229,9 @@ h1 {
 
 /* RTL: Hebrew, Arabic and Persian */
 html[dir="rtl"] .page { direction: rtl; }
-html[dir="rtl"] .language-bar { direction: ltr; justify-content: center; }
-html[dir="rtl"] .menu { direction: rtl; }
+html[dir="rtl"] .language-bar { justify-content: center; }
+html[dir="rtl"] .menu { direction: ltr; }
+html[dir="rtl"] .menu .item a { direction: rtl; }
 html[dir="rtl"] .subscribe-panel { direction: rtl; }
 html[dir="rtl"] .subscribe-panel p { font-family: Tahoma, Arial, sans-serif; }
 
@@ -291,16 +290,16 @@ html[dir="rtl"] .menu::after { left: 50%; }
 
   <nav class="menu" id="main-menu" aria-label="Menú principal">
     <div class="column">
-      <div class="item"><a href="./LPC/index.html" data-es="Acerca de LPC" data-en="About LPC" data-zh="关于 LPC" data-fr="À propos de LPC" data-it="Informazioni su LPC" data-pt="Sobre a LPC" data-he="אודות LPC" data-ar="حول LPC" data-hi="LPC के बारे में" data-ru="О проекте LPC" data-de="Über LPC" data-ja="LPCについて" data-tr="LPC Hakkında" data-el="Σχετικά με το LPC" data-fa="دربارهٔ LPC" data-sv="Om LPC" data-ko="LPC 소개" data-pl="O LPC" data-bn="LPC সম্পর্কে">Acerca de LPC</a></div>
-      <div class="item"><a href="./articulos/index.html" data-es="Artículos" data-en="Articles" data-zh="文章" data-fr="Articles" data-it="Articoli" data-pt="Artigos" data-he="מאמרים" data-ar="مقالات" data-hi="लेख" data-ru="Статьи" data-de="Artikel" data-ja="記事" data-tr="Makaleler" data-el="Άρθρα" data-fa="مقالات" data-sv="Artiklar" data-ko="기사" data-pl="Artykuły" data-bn="প্রবন্ধ">Artículos</a></div>
-      <div class="item"><a href="./ensenanzas/index.html" data-es="Enseñanzas" data-en="Teachings" data-zh="教导" data-fr="Enseignements" data-it="Insegnamenti" data-pt="Ensinamentos" data-he="לימוד" data-ar="تعاليم" data-hi="शिक्षाएँ" data-ru="Учения" data-de="Lehren" data-ja="教え" data-tr="Öğretiler" data-el="Διδασκαλίες" data-fa="آموزه‌ها" data-sv="Undervisning" data-ko="가르침" data-pl="Nauczanie" data-bn="শিক্ষা">Enseñanzas</a></div>
-      <div class="item"><a href="./oracion/index.html" data-es="Oración" data-en="Prayer" data-zh="祷告" data-fr="Prière" data-it="Preghiera" data-pt="Oração" data-he="תפילה" data-ar="الصلاة" data-hi="प्रार्थना" data-ru="Молитва" data-de="Gebet" data-ja="祈り" data-tr="Dua" data-el="Προσευχή" data-fa="دعا" data-sv="Bön" data-ko="기도" data-pl="Modlitwa" data-bn="প্রার্থনা">Oración</a></div>
+      <div class="item"><a href="./LPC/index.html" data-es="Acerca de LPC" data-sv="Om LPC" data-ko="LPC 소개" data-pl="O LPC" data-bn="LPC সম্পর্কে" data-en="About LPC" data-zh="关于 LPC" data-fr="À propos de LPC" data-it="Informazioni su LPC" data-pt="Sobre a LPC" data-he="אודות LPC" data-ar="حول LPC" data-hi="LPC के बारे में" data-ru="О проекте LPC" data-de="Über LPC" data-ja="LPCについて" data-tr="LPC Hakkında" data-el="Σχετικά με το LPC" data-fa="دربارهٔ LPC">Acerca de LPC</a></div>
+      <div class="item"><a href="./articulos/index.html" data-es="Artículos" data-sv="Artiklar" data-ko="기사" data-pl="Artykuły" data-bn="প্রবন্ধ" data-en="Articles" data-zh="文章" data-fr="Articles" data-it="Articoli" data-pt="Artigos" data-he="מאמרים" data-ar="مقالات" data-hi="लेख" data-ru="Статьи" data-de="Artikel" data-ja="記事" data-tr="Makaleler" data-el="Άρθρα" data-fa="مقالات">Artículos</a></div>
+      <div class="item"><a href="./ensenanzas/index.html" data-es="Enseñanzas" data-sv="Undervisning" data-ko="가르침" data-pl="Nauczanie" data-bn="শিক্ষা" data-en="Teachings" data-zh="教导" data-fr="Enseignements" data-it="Insegnamenti" data-pt="Ensinamentos" data-he="לימוד" data-ar="تعاليم" data-hi="शिक्षाएँ" data-ru="Учения" data-de="Lehren" data-ja="教え" data-tr="Öğretiler" data-el="Διδασκαλίες" data-fa="آموزه‌ها">Enseñanzas</a></div>
+      <div class="item"><a href="./oracion/index.html" data-es="Oración" data-sv="Bön" data-ko="기도" data-pl="Modlitwa" data-bn="প্রার্থনা" data-en="Prayer" data-zh="祷告" data-fr="Prière" data-it="Preghiera" data-pt="Oração" data-he="תפילה" data-ar="الصلاة" data-hi="प्रार्थना" data-ru="Молитва" data-de="Gebet" data-ja="祈り" data-tr="Dua" data-el="Προσευχή" data-fa="دعا">Oración</a></div>
     </div>
     <div class="column">
-      <div class="item"><a href="./descargas/index.html" data-es="Descargas" data-en="Downloads" data-zh="下载资源" data-fr="Téléchargements" data-it="Download" data-pt="Downloads" data-he="הורדות" data-ar="التنزيلات" data-hi="डाउनलोड" data-ru="Материалы" data-de="Downloads" data-ja="ダウンロード" data-tr="İndirmeler" data-el="Λήψεις" data-fa="دانلودها" data-sv="Nedladdningar" data-ko="다운로드" data-pl="Pliki do pobrania" data-bn="ডাউনলোড">Descargas</a></div>
-      <div class="item"><a href="./testimonios/index.html" data-es="Testimonios" data-en="Testimonials" data-zh="见证" data-fr="Témoignages" data-it="Testimonianze" data-pt="Testemunhos" data-he="עדויות" data-ar="شهادات" data-hi="गवाहियाँ" data-ru="Свидетельства" data-de="Zeugnisse" data-ja="証し" data-tr="Tanıklıklar" data-el="Μαρτυρίες" data-fa="شهادت‌ها" data-sv="Vittnesmål" data-ko="간증" data-pl="Świadectwa" data-bn="সাক্ষ্য">Testimonios</a></div>
-      <div class="item"><a href="./proyectos/index.html" data-es="Proyectos" data-en="Projects" data-zh="项目" data-fr="Projets" data-it="Progetti" data-pt="Projetos" data-he="פרויקטים" data-ar="مشاريع" data-hi="परियोजनाएँ" data-ru="Проекты" data-de="Projekte" data-ja="プロジェクト" data-tr="Projeler" data-el="Έργα" data-fa="پروژه‌ها" data-sv="Projekt" data-ko="프로젝트" data-pl="Projekty" data-bn="প্রকল্প">Proyectos</a></div>
-      <div class="item"><a href="./apoya/index.html" data-es="Apoya" data-en="Support" data-zh="支持 LPC" data-fr="Soutenir" data-it="Sostieni" data-pt="Apoie" data-he="תמיכה" data-ar="ادعم" data-hi="सहयोग करें" data-ru="Поддержать" data-de="Unterstützen" data-ja="支援する" data-tr="Destek Ol" data-el="Υποστήριξη" data-fa="حمایξη" data-sv="Stöd" data-ko="후원하기" data-pl="Wesprzyj" data-bn="সহায়তা করুন">Apoya</a></div>
+      <div class="item"><a href="./descargas/index.html" data-es="Descargas" data-sv="Nedladdningar" data-ko="다운로드" data-pl="Pliki do pobrania" data-bn="ডাউনলোড" data-en="Downloads" data-zh="下载资源" data-fr="Téléchargements" data-it="Download" data-pt="Downloads" data-he="הורדות" data-ar="التنزيلات" data-hi="डाउनलोड" data-ru="Материалы" data-de="Downloads" data-ja="ダウンロード" data-tr="İndirmeler" data-el="Λήψεις" data-fa="دانلودها">Descargas</a></div>
+      <div class="item"><a href="./testimonios/index.html" data-es="Testimonios" data-sv="Vittnesmål" data-ko="간증" data-pl="Świadectwa" data-bn="সাক্ষ্য" data-en="Testimonials" data-zh="见证" data-fr="Témoignages" data-it="Testimonianze" data-pt="Testemunhos" data-he="עדויות" data-ar="شهادات" data-hi="गवाहियाँ" data-ru="Свидетельства" data-de="Zeugnisse" data-ja="証し" data-tr="Tanıklıklar" data-el="Μαρτυρίες" data-fa="شهادت‌ها">Testimonios</a></div>
+      <div class="item"><a href="./proyectos/index.html" data-es="Proyectos" data-sv="Projekt" data-ko="프로젝트" data-pl="Projekty" data-bn="প্রকল্প" data-en="Projects" data-zh="项目" data-fr="Projets" data-it="Progetti" data-pt="Projetos" data-he="פרויקטים" data-ar="مشاريع" data-hi="परियोजनाएँ" data-ru="Проекты" data-de="Projekte" data-ja="プロジェクト" data-tr="Projeler" data-el="Έργα" data-fa="پروژه‌ها">Proyectos</a></div>
+      <div class="item"><a href="./apoya/index.html" data-es="Apoya" data-sv="Stöd" data-ko="후원" data-pl="Wsparcie" data-bn="সহায়তা" data-en="Support" data-zh="支持 LPC" data-fr="Soutenir" data-it="Sostieni" data-pt="Apoie" data-he="תמיכה" data-ar="ادعم" data-hi="सहयोग करें" data-ru="Поддержать" data-de="Unterstützen" data-ja="支援する" data-tr="Destek Ol" data-el="Υποστήριξη" data-fa="حمایξη">Apoya</a></div>
     </div>
   </nav>
 
@@ -349,7 +348,7 @@ html[dir="rtl"] .menu::after { left: 50%; }
     <a href="../index.html" id="back-link"
        data-es="Volver a Inicio" data-en="Back to Home" data-zh="返回首页"
        data-fr="Retour à l’accueil" data-it="Torna alla Home" data-pt="Voltar ao início"
-       data-he="חזרה לדף הבית" data-ar="العودة إلى الصفحة الرئيسية" data-hi="मुखपृष्ठ पर लौटें" data-ru="На главную" data-de="Zur Startseite" data-ja="ホームに戻る" data-tr="Ana Sayfaya Dön" data-el="Επιστροφή στην αρχική" data-fa="بازگشت به صفحهٔ اصلی" data-sv="Tillbaka till startsidan" data-ko="홈으로 돌아가기" data-pl="Powrót na stronę główną" data-bn="হোম পেজে ফিরে যান">Volver a Inicio</a>
+       data-he="חזרה לדף הבית" data-ar="العودة إلى الصفحة الرئيسية" data-hi="मुखपृष्ठ पर लौटें" data-ru="На главную" data-de="Zur Startseite" data-ja="ホームに戻る" data-tr="Ana Sayfaya Dön" data-el="Επιστροφή στην αρχική" data-fa="بازگشت به صفحهٔ اصلی" data-sv="Tillbaka till startsidan" data-ko="홈으로 돌아가기" data-pl="Powrót na stronę główną" data-bn="প্রচ্ছদে ফিরে যান">Volver a Inicio</a>
   </div>
 </div>
 
@@ -433,22 +432,22 @@ html[dir="rtl"] .menu::after { left: 50%; }
     },
     sv: {
       title: "Se, väx och dela",
-      documentTitle: "Se, väx och dela — Ordet i kapslar",
+      documentTitle: "Se, väx och dela — La Palabra en Cápsulas",
       menuLabel: "Huvudmeny"
     },
     ko: {
       title: "보고, 성장하고, 나누세요",
-      documentTitle: "보고, 성장하고, 나누세요 — 캡슐 속의 말씀",
+      documentTitle: "보고, 성장하고, 나누세요 — La Palabra en Cápsulas",
       menuLabel: "주 메뉴"
     },
     pl: {
       title: "Patrz, rozwijaj się i dziel",
-      documentTitle: "Patrz, rozwijaj się i dziel — Słowo w kapsułkach",
+      documentTitle: "Patrz, rozwijaj się i dziel — La Palabra en Cápsulas",
       menuLabel: "Menu główne"
     },
     bn: {
       title: "দেখুন, বেড়ে উঠুন ও ভাগ করে নিন",
-      documentTitle: "দেখুন, বেড়ে উঠুন ও ভাগ করে নিন — ক্যাপসুলে ঈশ্বরের বাক্য",
+      documentTitle: "দেখুন, বেড়ে উঠুন ও ভাগ করে নিন — ক্যাপসুলে ঈশ্বরের বাণী",
       menuLabel: "প্রধান মেনু"
     }
   };
@@ -464,6 +463,7 @@ html[dir="rtl"] .menu::after { left: 50%; }
 
     document.querySelectorAll("#main-menu a[data-es]").forEach(function (link) {
       link.textContent = link.getAttribute("data-" + lang) || link.getAttribute("data-es");
+      link.dir = ["he", "ar", "fa"].includes(lang) ? "rtl" : "ltr";
     });
 
     document.querySelectorAll("#subscribe-panel [data-es]").forEach(function (element) {
