@@ -247,11 +247,9 @@ html[dir="rtl"] .menu::after { left: 50%; }
 <div class="page">
 
   <nav class="language-bar" aria-label="Language selection">
-    <button type="button" class="lang-link" id="link-he" onclick="changeLanguage('he')" aria-pressed="false">עברית</button>
+    <button type="button" class="lang-link" id="link-en" onclick="changeLanguage('en')" aria-pressed="false">English</button>
     <span class="lang-divider">|</span>
     <button type="button" class="lang-link active" id="link-es" onclick="changeLanguage('es')" aria-pressed="true">Español</button>
-    <span class="lang-divider">|</span>
-    <button type="button" class="lang-link" id="link-en" onclick="changeLanguage('en')" aria-pressed="false">English</button>
     <span class="lang-divider">|</span>
     <button type="button" class="lang-link" id="link-zh" onclick="changeLanguage('zh')" aria-pressed="false">中文</button>
     <span class="lang-divider">|</span>
@@ -284,6 +282,8 @@ html[dir="rtl"] .menu::after { left: 50%; }
     <button type="button" class="lang-link" id="link-pl" onclick="changeLanguage('pl')" aria-pressed="false">Polski</button>
     <span class="lang-divider">|</span>
     <button type="button" class="lang-link" id="link-bn" onclick="changeLanguage('bn')" aria-pressed="false">বাংলা</button>
+    <span class="lang-divider">|</span>
+    <button type="button" class="lang-link" id="link-he" onclick="changeLanguage('he')" aria-pressed="false">עברית</button>
   </nav>
 
   <header><h1 id="page-title">Mira, Crece y Comparte</h1></header>
@@ -503,5 +503,6 @@ html[dir="rtl"] .menu::after { left: 50%; }
   changeLanguage(initialLanguage);
 })();
 </script>
+ <script src="/Explora/idiomas.js" defer></script>
 </body>
 </html>
