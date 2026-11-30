@@ -1,1 +1,282 @@
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<meta name="description" content="¿La tecnología es buena o es mala? — La Palabra en Cápsulas">
+<title>¿La tecnología es buena o es mala? — LPC</title>
+
+<link rel="preconnect" href="https://googleapis.com">
+<link rel="preconnect" href="https://gstatic.com" crossorigin>
+<link href="https://googleapis.com/css2?family=Inter:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #FAF6F0;
+    font-family: 'Inter', Arial, sans-serif;
+    color: #2B2B2B;
+    font-size: 16px;
+    line-height: 1.6;
+    margin: 0;
+    padding: 40px 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.container {
+    max-width: 800px;
+    width: 100%;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.subtitle-top {
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #555555;
+    margin-bottom: 12px;
+    font-weight: 700;
+}
+
+h1 {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 36px;
+    color: #0F3661;
+    margin: 0 0 15px;
+    font-weight: bold;
+    line-height: 1.35;
+}
+
+.tagline {
+    font-family: 'Inter', Arial, sans-serif;
+    font-style: italic;
+    color: #8C7B6E;
+    font-size: 17px;
+    margin: 0 auto;
+    max-width: 650px;
+    text-align: center;
+    line-height: 1.6;
+}
+
+.article-image {
+    width: 100%;
+    max-height: 450px;
+    object-fit: cover;
+    border-radius: 6px;
+    margin-bottom: 30px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    display: block;
+}
+
+.card {
+    background-color: #E6F0FA;
+    border-left: 5px solid #0F3661;
+    border-radius: 4px;
+    padding: 35px 40px;
+    margin-bottom: 30px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
+}
+
+p {
+    font-family: 'Inter', Arial, sans-serif;
+    font-size: 16px;
+    color: #333333;
+    margin-top: 0;
+    margin-bottom: 20px;
+    text-align: justify;
+    line-height: 1.8;
+}
+
+p:last-child {
+    margin-bottom: 0;
+}
+
+ul.article-list {
+    margin: 0 0 20px 0;
+    padding-left: 22px;
+}
+
+ul.article-list li {
+    font-family: 'Inter', Arial, sans-serif;
+    font-size: 16px;
+    color: #333333;
+    margin-bottom: 15px;
+    text-align: justify;
+    line-height: 1.8;
+}
+
+ul.article-list li:last-child {
+    margin-bottom: 0;
+}
+
+.italic-text {
+    font-style: italic;
+}
+
+.menu-link {
+    color: #0F3661;
+    font-weight: 700;
+    text-decoration: underline;
+}
+
+.menu-link:hover {
+    color: #164980;
+}
+
+.footer-nav {
+    text-align: center;
+    margin-top: 40px;
+    margin-bottom: 20px;
+}
+
+.btn-back {
+    display: inline-block;
+    padding: 12px 30px;
+    background-color: #0F3661;
+    color: #FFFFFF;
+    text-decoration: none;
+    font-family: 'Inter', Arial, sans-serif;
+    font-size: 15px;
+    font-weight: 700;
+    border-radius: 4px;
+    letter-spacing: 1px;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    box-shadow: 0 2px 6px rgba(15, 54, 97, 0.2);
+}
+
+.btn-back:hover {
+    background-color: #164980;
+    transform: translateY(-1px);
+}
+
+/* Estilos preparados para los futuros comentarios estilo Tooltip */
+.tooltip {
+    position: relative;
+    border-bottom: 2px dotted #0F3661;
+    color: #0F3661;
+    font-weight: 700;
+    cursor: help;
+}
+
+.tooltip .tooltip-text {
+    visibility: hidden;
+    width: 240px;
+    background-color: #0F3661;
+    color: #FFFFFF;
+    text-align: left;
+    font-family: 'Inter', Arial, sans-serif;
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 1.5;
+    border-radius: 4px;
+    padding: 10px 12px;
+    position: absolute;
+    z-index: 10;
+    bottom: 130%;
+    left: 50%;
+    transform: translateX(-50%);
+    opacity: 0;
+    transition: opacity 0.25s ease;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    pointer-events: none;
+}
+
+.tooltip .tooltip-text::after {
+    content: "";
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    margin-left: -6px;
+    border-width: 6px;
+    border-style: solid;
+    border-color: #0F3661 transparent transparent transparent;
+}
+
+.tooltip:hover .tooltip-text,
+.tooltip:focus .tooltip-text {
+    visibility: visible;
+    opacity: 1;
+}
+
+@media (max-width: 700px) {
+    body {
+        padding: 25px 16px;
+    }
+
+    header {
+        margin-bottom: 25px;
+    }
+
+    h1 {
+        font-size: 30px;
+    }
+
+    .tagline {
+        font-size: 16px;
+    }
+
+    .card {
+        padding: 25px 22px;
+        margin-bottom: 24px;
+    }
+
+    p, ul.article-list li {
+        font-size: 16px;
+        line-height: 1.8;
+    }
+
+    .btn-back {
+        max-width: 100%;
+        padding: 12px 24px;
+        letter-spacing: 0.5px;
+    }
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+
+    <header>
+        <div class="subtitle-top">Breve de hoy …</div>
+        <h1>¿La tecnología es buena o es mala?</h1>
+        <p class="tagline">El Señor vino a darnos descanso, no a agobiarnos con más problemas</p>
+    </header>
+
+    <!-- Asegúrate de subir innovacion.jpg a la misma carpeta en GitHub -->
+    <img src="innovacion.jpg" alt="Ilustración sobre el avance tecnológico y la creación" class="article-image">
+
+    <main class="card">
+        <p>Es bueno entender que la frase: <span class="italic-text">con el sudor de tu rostro ganarás el pan</span>, fue dada en el momento de la maldición en Génesis cuando el hombre desobedeció a Dios, al tomar el árbol de la ciencia del bien y del mal con Eva su mujer.</p>
+
+        <p>Con la venida del Mesías, Él cargó sobre sus espaldas el pecado de todos nosotros y pavimentó la vía para que los seres humanos volviéramos a Dios. Aun antes de la maldición había trabajo pero todo era gratis, y tampoco había sudor con él. Por ello, en su misericordia, Él ha ofrecido el verdadero reposo, para que el hombre no tenga que <span class="italic-text">trabajar</span> por la comida terrenal que perece como principal objetivo sino por la comida que es eterna y que es dada por el Hijo de Dios. Al hacerlo, dice Mateo 6.33, todas las cosas —como sustento y abrigo— serán añadidas.</p>
+
+        <ul class="article-list">
+            <li>Hay quienes trabajan inteligentemente. Con los avances tecnológicos, Dios se la quiere poner al hombre más fácil para que gane su sustento. Las futuras madres cuentan con anestesia epidural para que tengan un parto casi sin dolor. Eso es avance.</li>
+            <li>No digo que no haya desafíos por vencer, pero el mandato sigue siendo el mismo, el cual es <span class="italic-text">poner los ojos en Jesús</span>, el autor y consumador de la fe.</li>
+        </ul>
+
+        <p>Dios es Rey y Señor sobre todo conocimiento y debemos usar este para lo que es provechoso. Eso sí, llegará el tiempo que los malos lo utilizarán para manipular, pero mientras el Espíritu Santo esté en la tierra —en su Iglesia— (y antes del rapto) estaremos en control.</p>
+
+        <p>No hay que preocuparse por lo que el enemigo de Dios quiera o vaya a hacer a futuro, más bien lo que hay que hacer, es atender al llamado del Señor a su Obra pues es lo más importante ya que incide para que otros más se salven.</p>
+
+        <p>Ya para finalizar y para aclarar malos entendidos, es bueno dejar constancia que el concepto de <span class="italic-text">ciencia</span> que utilizan los humanos es muy diferente al que Dios estará implementando en los tiempos finales. De eso hablo en una enseñanza posterior que estaré posteando en breve y que se reserva a los suscritos. Y si no lo has hecho, te recuerdo que el enlace, para acceder a más temas, está en la <a href="#" class="menu-link">sección Menú</a> de LPC.</p>
+    </main>
+
+    <div class="footer-nav">
+        <a href="index.html" class="btn-back">Volver al Menú</a>
+    </div>
+
+</div>
+</body>
+</html>
 
