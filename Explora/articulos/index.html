@@ -259,32 +259,50 @@ html[dir="rtl"] .footer-nav a {
   transition: none;
  }
 }
-</style>
+\n.lang-options{direction:ltr;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:6px}\n</style>
 </head>
 
 <body>
 <main class="page">
 
 <nav class="language-bar" id="language-bar" aria-label="Selección de idioma">
-<button type="button" class="lang-link active" id="link-es" onclick="changeLanguage('es')" aria-pressed="true" lang="es">Español</button><span class="lang-divider" aria-hidden="true">|</span>
-<button type="button" class="lang-link" id="link-en" onclick="changeLanguage('en')" aria-pressed="false" lang="en">English</button><span class="lang-divider" aria-hidden="true">|</span>
-<button type="button" class="lang-link" id="link-zh" onclick="changeLanguage('zh')" aria-pressed="false" lang="zh-CN">简体中文</button><span class="lang-divider" aria-hidden="true">|</span>
-<button type="button" class="lang-link" id="link-fr" onclick="changeLanguage('fr')" aria-pressed="false" lang="fr">Français</button><span class="lang-divider" aria-hidden="true">|</span>
-<button type="button" class="lang-link" id="link-it" onclick="changeLanguage('it')" aria-pressed="false" lang="it">Italiano</button><span class="lang-divider" aria-hidden="true">|</span>
-<button type="button" class="lang-link" id="link-pt" onclick="changeLanguage('pt')" aria-pressed="false" lang="pt">Português</button><span class="lang-divider" aria-hidden="true">|</span>
-<button type="button" class="lang-link" id="link-he" onclick="changeLanguage('he')" aria-pressed="false" lang="he">עברית</button><span class="lang-divider" aria-hidden="true">|</span>
-<button type="button" class="lang-link" id="link-ar" onclick="changeLanguage('ar')" aria-pressed="false" lang="ar">العربية</button><span class="lang-divider" aria-hidden="true">|</span>
-<button type="button" class="lang-link" id="link-hi" onclick="changeLanguage('hi')" aria-pressed="false" lang="hi">हिन्दी</button><span class="lang-divider" aria-hidden="true">|</span>
-<button type="button" class="lang-link" id="link-ru" onclick="changeLanguage('ru')" aria-pressed="false" lang="ru">Русский</button><span class="lang-divider" aria-hidden="true">|</span>
-<button type="button" class="lang-link" id="link-de" onclick="changeLanguage('de')" aria-pressed="false" lang="de">Deutsch</button><span class="lang-divider" aria-hidden="true">|</span>
-<button type="button" class="lang-link" id="link-ja" onclick="changeLanguage('ja')" aria-pressed="false" lang="ja">日本語</button><span class="lang-divider" aria-hidden="true">|</span>
-<button type="button" class="lang-link" id="link-tr" onclick="changeLanguage('tr')" aria-pressed="false" lang="tr">Türkçe</button><span class="lang-divider" aria-hidden="true">|</span>
-<button type="button" class="lang-link" id="link-el" onclick="changeLanguage('el')" aria-pressed="false" lang="el">Ελληνικά</button><span class="lang-divider" aria-hidden="true">|</span>
-<button type="button" class="lang-link" id="link-fa" onclick="changeLanguage('fa')" aria-pressed="false" lang="fa">فارسی</button><span class="lang-divider" aria-hidden="true">|</span>
-<button type="button" class="lang-link" id="link-sv" onclick="changeLanguage('sv')" aria-pressed="false" lang="sv">Svenska</button><span class="lang-divider" aria-hidden="true">|</span>
-<button type="button" class="lang-link" id="link-ko" onclick="changeLanguage('ko')" aria-pressed="false" lang="ko">한국어</button><span class="lang-divider" aria-hidden="true">|</span>
-<button type="button" class="lang-link" id="link-pl" onclick="changeLanguage('pl')" aria-pressed="false" lang="pl">Polski</button><span class="lang-divider" aria-hidden="true">|</span>
+<button type="button" class="lang-link" id="link-en" onclick="changeLanguage('en')" aria-pressed="false" lang="en">English</button>
+<span class="lang-divider" aria-hidden="true">|</span>
+<button type="button" class="lang-link active" id="link-es" onclick="changeLanguage('es')" aria-pressed="true" lang="es">Español</button>
+<span class="lang-divider" aria-hidden="true">|</span>
+<button type="button" class="lang-link" id="link-zh" onclick="changeLanguage('zh')" aria-pressed="false" lang="zh-CN">简体中文</button>
+<span class="lang-divider" aria-hidden="true">|</span>
+<button type="button" class="lang-link" id="link-fr" onclick="changeLanguage('fr')" aria-pressed="false" lang="fr">Français</button>
+<span class="lang-divider" aria-hidden="true">|</span>
+<button type="button" class="lang-link" id="link-it" onclick="changeLanguage('it')" aria-pressed="false" lang="it">Italiano</button>
+<span class="lang-divider" aria-hidden="true">|</span>
+<button type="button" class="lang-link" id="link-pt" onclick="changeLanguage('pt')" aria-pressed="false" lang="pt">Português</button>
+<span class="lang-divider" aria-hidden="true">|</span>
+<button type="button" class="lang-link" id="link-ar" onclick="changeLanguage('ar')" aria-pressed="false" lang="ar">العربية</button>
+<span class="lang-divider" aria-hidden="true">|</span>
+<button type="button" class="lang-link" id="link-hi" onclick="changeLanguage('hi')" aria-pressed="false" lang="hi">हिन्दी</button>
+<span class="lang-divider" aria-hidden="true">|</span>
+<button type="button" class="lang-link" id="link-ru" onclick="changeLanguage('ru')" aria-pressed="false" lang="ru">Русский</button>
+<span class="lang-divider" aria-hidden="true">|</span>
+<button type="button" class="lang-link" id="link-de" onclick="changeLanguage('de')" aria-pressed="false" lang="de">Deutsch</button>
+<span class="lang-divider" aria-hidden="true">|</span>
+<button type="button" class="lang-link" id="link-ja" onclick="changeLanguage('ja')" aria-pressed="false" lang="ja">日本語</button>
+<span class="lang-divider" aria-hidden="true">|</span>
+<button type="button" class="lang-link" id="link-tr" onclick="changeLanguage('tr')" aria-pressed="false" lang="tr">Türkçe</button>
+<span class="lang-divider" aria-hidden="true">|</span>
+<button type="button" class="lang-link" id="link-el" onclick="changeLanguage('el')" aria-pressed="false" lang="el">Ελληνικά</button>
+<span class="lang-divider" aria-hidden="true">|</span>
+<button type="button" class="lang-link" id="link-fa" onclick="changeLanguage('fa')" aria-pressed="false" lang="fa">فارسی</button>
+<span class="lang-divider" aria-hidden="true">|</span>
+<button type="button" class="lang-link" id="link-sv" onclick="changeLanguage('sv')" aria-pressed="false" lang="sv">Svenska</button>
+<span class="lang-divider" aria-hidden="true">|</span>
+<button type="button" class="lang-link" id="link-ko" onclick="changeLanguage('ko')" aria-pressed="false" lang="ko">한국어</button>
+<span class="lang-divider" aria-hidden="true">|</span>
+<button type="button" class="lang-link" id="link-pl" onclick="changeLanguage('pl')" aria-pressed="false" lang="pl">Polski</button>
+<span class="lang-divider" aria-hidden="true">|</span>
 <button type="button" class="lang-link" id="link-bn" onclick="changeLanguage('bn')" aria-pressed="false" lang="bn">বাংলা</button>
+<span class="lang-divider" aria-hidden="true">|</span>
+<button type="button" class="lang-link" id="link-he" onclick="changeLanguage('he')" aria-pressed="false" lang="he">עברית</button>
 </nav>
 
 <header>
@@ -293,6 +311,14 @@ html[dir="rtl"] .footer-nav a {
 </header>
 
 <section class="article-list" id="article-list" aria-label="Lista de artículos">
+<!-- ARTÍCULO NUEVO: TECNOLOGÍA -->
+<article class="article-card">
+<h2 id="technology-title">¿La tecnología es buena o es mala?</h2>
+<p id="technology-description">Una reflexión sobre los avances tecnológicos, el trabajo, el verdadero descanso y el uso provechoso del conocimiento bajo el señorío de Dios.</p>
+<a class="read-link" id="technology-link" href="aprovechando-la-tecnologia.html">Leer artículo →</a>
+</article>
+
+
 
 <!-- ARTÍCULO 1: GRATITUD -->
 
@@ -794,6 +820,7 @@ link:"প্রবন্ধটি পড়ুন →"
 
 };
 
+const technologyTranslations={en:{"title": "Is Technology Good or Bad?", "description": "A reflection on technology, work, true rest, and using knowledge for good under God's lordship.", "link": "Read article →"},es:{"title": "¿La tecnología es buena o es mala?", "description": "Una reflexión sobre los avances tecnológicos, el trabajo, el verdadero descanso y el uso provechoso del conocimiento bajo el señorío de Dios.", "link": "Leer artículo →"},zh:{"title": "科技究竟是好是坏？", "description": "反思科技进步、工作、真正的安息，以及在上帝主权之下善用知识。", "link": "阅读文章 →"},fr:{"title": "La technologie est-elle bonne ou mauvaise ?", "description": "Une réflexion sur les progrès technologiques, le travail, le véritable repos et l’usage bénéfique de la connaissance sous la seigneurie de Dieu.", "link": "Lire l’article →"},it:{"title": "La tecnologia è buona o cattiva?", "description": "Una riflessione sui progressi tecnologici, il lavoro, il vero riposo e l’uso utile della conoscenza sotto la signoria di Dio.", "link": "Leggi l’articolo →"},pt:{"title": "A tecnologia é boa ou má?", "description": "Uma reflexão sobre os avanços tecnológicos, o trabalho, o verdadeiro descanso e o uso proveitoso do conhecimento sob o senhorio de Deus.", "link": "Ler artigo →"},ar:{"title": "هل التكنولوجيا جيدة أم سيئة؟", "description": "تأمل في التقدم التكنولوجي والعمل والراحة الحقيقية والاستخدام النافع للمعرفة تحت سيادة الله.", "link": "اقرأ المقال ←"},hi:{"title": "क्या तकनीक अच्छी है या बुरी?", "description": "तकनीकी प्रगति, काम, सच्चे विश्राम और परमेश्वर की प्रभुता में ज्ञान के लाभदायक उपयोग पर एक चिंतन।", "link": "लेख पढ़ें →"},ru:{"title": "Технологии — это хорошо или плохо?", "description": "Размышление о технологическом прогрессе, труде, истинном покое и полезном применении знаний под властью Бога.", "link": "Читать статью →"},de:{"title": "Ist Technologie gut oder schlecht?", "description": "Ein Nachdenken über technologischen Fortschritt, Arbeit, wahre Ruhe und den sinnvollen Einsatz von Wissen unter Gottes Herrschaft.", "link": "Artikel lesen →"},ja:{"title": "テクノロジーは良いものか、それとも悪いものか？", "description": "技術の進歩、働くこと、真の安息、そして神の主権のもとで知識を有益に用いることについての考察。", "link": "記事を読む →"},tr:{"title": "Teknoloji iyi mi, kötü mü?", "description": "Teknolojik gelişmeler, çalışma, gerçek dinlenme ve Tanrı’nın egemenliği altında bilginin yararlı kullanımı üzerine bir düşünce.", "link": "Makaleyi oku →"},el:{"title": "Είναι η τεχνολογία καλή ή κακή;", "description": "Ένας προβληματισμός για την τεχνολογική πρόοδο, την εργασία, την αληθινή ανάπαυση και την ωφέλιμη χρήση της γνώσης υπό την κυριαρχία του Θεού.", "link": "Διαβάστε το άρθρο →"},fa:{"title": "آیا فناوری خوب است یا بد؟", "description": "تأملی درباره پیشرفت فناوری، کار، آرامش حقیقی و استفاده سودمند از دانش در حاکمیت خداوند.", "link": "خواندن مقاله ←"},sv:{"title": "Är tekniken bra eller dålig?", "description": "En reflektion om tekniska framsteg, arbete, sann vila och hur kunskap kan användas på ett gott sätt under Guds herravälde.", "link": "Läs artikeln →"},ko:{"title": "기술은 좋은 것일까요, 나쁜 것일까요?", "description": "기술의 발전, 노동, 참된 안식, 그리고 하나님의 주권 아래에서 지식을 유익하게 사용하는 것에 대한 묵상입니다.", "link": "글 읽기 →"},pl:{"title": "Czy technologia jest dobra, czy zła?", "description": "Refleksja nad postępem technologicznym, pracą, prawdziwym odpoczynkiem i pożytecznym wykorzystaniem wiedzy pod panowaniem Boga.", "link": "Czytaj artykuł →"},bn:{"title": "প্রযুক্তি কি ভালো, না মন্দ?", "description": "প্রযুক্তির অগ্রগতি, কাজ, প্রকৃত বিশ্রাম এবং ঈশ্বরের কর্তৃত্বে জ্ঞানের উপকারী ব্যবহার নিয়ে একটি চিন্তাভাবনা।", "link": "প্রবন্ধ পড়ুন →"},he:{"title": "האם הטכנולוגיה טובה או רעה?", "description": "מחשבה על התקדמות טכנולוגית, עבודה, מנוחה אמיתית ושימוש מועיל בידע תחת ריבונותו של אלוהים.", "link": "לקריאת המאמר ←"}};
 function changeLanguage(lang) {
 
  if (!Object.prototype.hasOwnProperty.call(translations, lang)) {
@@ -816,6 +843,11 @@ function changeLanguage(lang) {
  document.getElementById("thanks-title").textContent = thanks.title;
  document.getElementById("thanks-description").textContent = thanks.description;
  document.getElementById("thanks-link").textContent = thanks.link;
+ const technology = technologyTranslations[lang];
+ document.getElementById("technology-title").textContent = technology.title;
+ document.getElementById("technology-description").textContent = technology.description;
+ document.getElementById("technology-link").textContent = technology.link;
+ document.getElementById("technology-link").href = "aprovechando-la-tecnologia.html?lang=" + lang;
 
  /* ARTÍCULO SOBRE LAS TINIEBLAS */
 
