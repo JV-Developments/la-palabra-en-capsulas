@@ -107,6 +107,29 @@
     font-weight: 600;
   }
 
+  .bottom-nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 14px 28px;
+    margin: 42px auto 0;
+    padding-top: 24px;
+    border-top: 1px solid #ddd;
+    text-align: center;
+  }
+
+  .bottom-nav a {
+    color: var(--blue);
+    font-size: 16px;
+    font-weight: 600;
+    text-decoration: none;
+  }
+
+  .bottom-nav a:hover {
+    color: var(--blue-2);
+    text-decoration: underline;
+  }
+
   @media (max-width: 700px) {
     body {
       padding: 0;
@@ -221,7 +244,6 @@
 <body>
 <main class="page">
   <header class="header">
-    <p class="section-label">Breve de hoy</p>
     <h1>¿Deben trabajar secularmente<br>los pastores?</h1>
   </header>
 
@@ -253,6 +275,11 @@
 
     <p class="closing">Reconoce pues con creces, a los que se ocupan en propagar la sana doctrina y en anunciar la salvación en el único Nombre que salva: Jesucristo.</p>
   </article>
+
+  <nav class="bottom-nav" aria-label="Navegación al final de la enseñanza">
+    <a href="https://lpcapsulas.com/Explora/ensenanzas/index.html">← Volver a Enseñanzas</a>
+    <a href="https://lpcapsulas.com/Explora/menu.html">Volver al Menú</a>
+  </nav>
 </main>
 
 <script>
