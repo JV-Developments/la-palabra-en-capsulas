@@ -560,12 +560,32 @@ const T = {
 
 };
 
+function syncLanguageLinks(lang){
+  document.querySelectorAll('a[href]').forEach(a=>{
+    try{
+      const u = new URL(a.href, window.location.href);
+      if(u.origin === window.location.origin){
+        u.searchParams.set('lang', lang);
+        a.href = u.href;
+      }
+    }catch(e){}
+  });
+}
+
+function saveLanguage(lang){
+  try{
+    localStorage.setItem('lpc-language', lang);
+    localStorage.setItem('user_language', lang);
+  }catch(e){}
+}
+
 function setLanguage(lang){
 
+  if(!T[lang]) lang = 'es';
   const t = T[lang] || T.es;
 
-  document.documentElement.lang = lang;
-  document.documentElement.dir = t.dir;
+  document.documentElement.lang = lang === 'zh' ? 'zh-CN' : lang;
+  document.documentElement.dir = t.dir || (['he','ar','fa'].includes(lang) ? 'rtl' : 'ltr');
 
   document.title = t.documentTitle;
 
@@ -591,6 +611,9 @@ function setLanguage(lang){
       button.dataset.lang === lang ? "true" : "false"
     );
   });
+
+  saveLanguage(lang);
+  syncLanguageLinks(lang);
 }
 
 document.querySelectorAll("#languageSelector button").forEach(button=>{
@@ -599,7 +622,16 @@ document.querySelectorAll("#languageSelector button").forEach(button=>{
   });
 });
 
-setLanguage("es");
+// Prioridad: idioma recibido en la URL, luego idioma guardado y, por último, español.
+let initialLanguage = 'es';
+try{
+  const savedLanguage = localStorage.getItem('lpc-language') || localStorage.getItem('user_language');
+  if(savedLanguage && T[savedLanguage]) initialLanguage = savedLanguage;
+}catch(e){}
+const pageParams = new URLSearchParams(window.location.search);
+const urlLanguage = pageParams.get('lang');
+if(urlLanguage && T[urlLanguage]) initialLanguage = urlLanguage;
+setLanguage(initialLanguage);
 </script>
 
 </body>
