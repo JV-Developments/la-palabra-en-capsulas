@@ -95,6 +95,37 @@ h1 {
   color: var(--gold);
 }
 
+/* BOTÓN ORA POR MÍ · COMENTARIOS */
+.prayer-panel {
+  width: min(700px, 100%);
+  margin: -12px auto 28px;
+  text-align: center;
+}
+.prayer-button {
+  display: inline-block;
+  padding: 11px 24px;
+  background: transparent;
+  color: var(--gold);
+  border: 1.5px solid var(--gold);
+  border-radius: 6px;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 19px;
+  font-weight: 700;
+  line-height: 1.45;
+  text-decoration: none;
+  box-shadow: 0 3px 10px rgba(0,0,0,.12);
+  transition: background .2s ease, color .2s ease, transform .2s ease;
+}
+.prayer-button:hover {
+  background: var(--gold);
+  color: #17365D;
+  transform: translateY(-2px);
+}
+.prayer-button:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 4px;
+}
+
 /* MENÚ */
 .menu {
   width: min(850px, 100%);
@@ -210,7 +241,7 @@ h1 {
   .language-bar { margin-bottom: 8px; justify-content: center; gap: 6px; }
   header { width: 100%; margin-top: 16px; margin-bottom: 28px; text-align: center; }
   h1 { font-size: 36px; line-height: 1.2; }
-  .menu { display: block; width: 100%; margin-top: 0; }
+  .prayer-panel { width: 100%; margin: -8px auto 24px; }\n  .prayer-button { max-width: 100%; padding: 10px 17px; font-size: 17px; }\n  .menu { display: block; width: 100%; margin-top: 0; }
   .menu::after { display: none; }
   .column { align-items: flex-start; gap: 9px; }
   .column + .column { margin-top: 9px; }
@@ -232,7 +263,7 @@ html[dir="rtl"] .page { direction: rtl; }
 html[dir="rtl"] .language-bar { justify-content: center; }
 html[dir="rtl"] .menu { direction: ltr; }
 html[dir="rtl"] .menu .item a { direction: rtl; }
-html[dir="rtl"] .subscribe-panel { direction: rtl; }
+html[dir="rtl"] .prayer-panel { direction: rtl; }\nhtml[dir="rtl"] .subscribe-panel { direction: rtl; }
 html[dir="rtl"] .subscribe-panel p { font-family: Tahoma, Arial, sans-serif; }
 
 html[dir="rtl"] .menu::after { left: 50%; }
@@ -287,6 +318,31 @@ html[dir="rtl"] .menu::after { left: 50%; }
   </nav>
 
   <header><h1 id="page-title">Mira, Crece y Comparte</h1></header>
+
+  <section class="prayer-panel" aria-label="Ora por mí y comentarios">
+    <a class="prayer-button" id="prayer-button"
+       href="https://forms.gle/ZsJjupodCgNczdTJ8"
+       target="_blank" rel="noopener noreferrer"
+       data-es="Ora por mí · Comentarios"
+       data-en="Pray for me · Comments"
+       data-zh="请为我祷告 · 留言"
+       data-fr="Priez pour moi · Commentaires"
+       data-it="Prega per me · Commenti"
+       data-pt="Ore por mim · Comentários"
+       data-he="התפללו עבורי · תגובות"
+       data-ar="صلّوا من أجلي · تعليقات"
+       data-hi="मेरे लिए प्रार्थना करें · टिप्पणियाँ"
+       data-ru="Помолитесь обо мне · Комментарии"
+       data-de="Betet für mich · Kommentare"
+       data-ja="私のために祈ってください · コメント"
+       data-tr="Benim için dua edin · Yorumlar"
+       data-el="Προσευχηθείτε για μένα · Σχόλια"
+       data-fa="برای من دعا کنید · دیدگاه‌ها"
+       data-sv="Be för mig · Kommentarer"
+       data-ko="저를 위해 기도해 주세요 · 댓글"
+       data-pl="Módlcie się za mnie · Komentarze"
+       data-bn="আমার জন্য প্রার্থনা করুন · মন্তব্য">Ora por mí · Comentarios</a>
+  </section>
 
   <nav class="menu" id="main-menu" aria-label="Menú principal">
     <div class="column">
@@ -460,6 +516,9 @@ html[dir="rtl"] .menu::after { left: 50%; }
     document.title = translations[lang].documentTitle;
     document.getElementById("page-title").textContent = translations[lang].title;
     document.getElementById("main-menu").setAttribute("aria-label", translations[lang].menuLabel);
+
+    const prayerButton = document.getElementById("prayer-button");
+    prayerButton.textContent = prayerButton.getAttribute("data-" + lang) || prayerButton.getAttribute("data-es");
 
     document.querySelectorAll("#main-menu a[data-es]").forEach(function (link) {
       link.textContent = link.getAttribute("data-" + lang) || link.getAttribute("data-es");
