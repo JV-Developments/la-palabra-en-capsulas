@@ -241,7 +241,9 @@ h1 {
   .language-bar { margin-bottom: 8px; justify-content: center; gap: 6px; }
   header { width: 100%; margin-top: 16px; margin-bottom: 28px; text-align: center; }
   h1 { font-size: 36px; line-height: 1.2; }
-  .prayer-panel { width: 100%; margin: -8px auto 24px; }\n  .prayer-button { max-width: 100%; padding: 10px 17px; font-size: 17px; }\n  .menu { display: block; width: 100%; margin-top: 0; }
+  .prayer-panel { width: 100%; margin: -8px auto 24px; }
+  .prayer-button { max-width: 100%; padding: 10px 17px; font-size: 17px; }
+  .menu { display: block; width: 100%; margin-top: 0; }
   .menu::after { display: none; }
   .column { align-items: flex-start; gap: 9px; }
   .column + .column { margin-top: 9px; }
@@ -263,7 +265,8 @@ html[dir="rtl"] .page { direction: rtl; }
 html[dir="rtl"] .language-bar { justify-content: center; }
 html[dir="rtl"] .menu { direction: ltr; }
 html[dir="rtl"] .menu .item a { direction: rtl; }
-html[dir="rtl"] .prayer-panel { direction: rtl; }\nhtml[dir="rtl"] .subscribe-panel { direction: rtl; }
+html[dir="rtl"] .prayer-panel { direction: rtl; }
+html[dir="rtl"] .subscribe-panel { direction: rtl; }
 html[dir="rtl"] .subscribe-panel p { font-family: Tahoma, Arial, sans-serif; }
 
 html[dir="rtl"] .menu::after { left: 50%; }
@@ -409,6 +412,9 @@ html[dir="rtl"] .menu::after { left: 50%; }
 </div>
 
 <script>
+(function () {
+  "use strict";
+
   const prayerFormUrls = {
     es: "https://forms.gle/ZsJjupodCgNczdTJ8",
     en: "https://forms.gle/hqcY9MMrwhkRGzeT8",
