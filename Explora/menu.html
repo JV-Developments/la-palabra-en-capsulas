@@ -409,7 +409,28 @@ html[dir="rtl"] .menu::after { left: 50%; }
 </div>
 
 <script>
-(function () {
+  const prayerFormUrls = {
+    es: "https://forms.gle/ZsJjupodCgNczdTJ8",
+    en: "https://forms.gle/hqcY9MMrwhkRGzeT8",
+    zh: "https://forms.gle/yWXkd5o91gETX7Af9",
+    fr: "https://forms.gle/9osCSoe8abwmJeu7A",
+    it: "https://forms.gle/CMCDJgjEfRMJif7h9",
+    pt: "https://forms.gle/45BhvB5mn9iKJqPJ8",
+    he: "https://forms.gle/wep5JT23wb4WQu1G9",
+    ar: "https://forms.gle/2gZ1mkFvjir2LYXd8",
+    hi: "https://forms.gle/qTf37pRyPCWdakDT7",
+    ru: "https://forms.gle/k3Rrj6Xo6VMhPjNX7",
+    de: "https://forms.gle/a4KgSgfm4HDMDknw6",
+    ja: "https://forms.gle/UBV4E7CFSYGu8N4y7",
+    tr: "https://forms.gle/7TRihGgHaAX8jfNg7",
+    el: "https://forms.gle/aA7ZgSm69FuU15Zq5",
+    fa: "https://forms.gle/s9bZDQFeizwK23nt9",
+    sv: "https://forms.gle/XXmitbYgqRosHAqF6",
+    ko: "https://forms.gle/nNGUYPHRKcpLegqk9",
+    pl: "https://forms.gle/rZdngbMwFM9v72D18",
+    bn: "https://forms.gle/Q277w4gEia172JbNA",
+  };
+
   const translations = {
     es: {
       title: "Mira, Crece y Comparte",
@@ -519,6 +540,7 @@ html[dir="rtl"] .menu::after { left: 50%; }
 
     const prayerButton = document.getElementById("prayer-button");
     prayerButton.textContent = prayerButton.getAttribute("data-" + lang) || prayerButton.getAttribute("data-es");
+    prayerButton.href = prayerFormUrls[lang] || prayerFormUrls.es;
 
     document.querySelectorAll("#main-menu a[data-es]").forEach(function (link) {
       link.textContent = link.getAttribute("data-" + lang) || link.getAttribute("data-es");
