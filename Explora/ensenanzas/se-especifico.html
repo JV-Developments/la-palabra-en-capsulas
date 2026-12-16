@@ -12,6 +12,7 @@ body{margin:0;background:var(--bg);color:var(--text);font-family:"Segoe UI",Taho
 .page{width:min(900px,calc(100% - 32px));margin:36px auto;background:var(--paper);padding:48px 72px 56px;border-radius:10px}
 header{text-align:center;margin-bottom:26px}.brand{font-size:13px;letter-spacing:2px;text-transform:uppercase;color:var(--accent);margin-bottom:10px}
 h1{margin:0;color:var(--accent);font-family:Georgia,"Times New Roman",serif;font-size:38px;line-height:1.3}
+.bible-reference{margin:7px 0 0;color:#687383;font-size:14px;line-height:1.4;font-style:italic}
 .language-selector{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin:0 auto 34px}
 .language-selector button{font:600 14px "Segoe UI",Tahoma,sans-serif;color:var(--accent);background:transparent;border:1px solid #b9c2ce;border-radius:20px;padding:6px 13px;cursor:pointer}
 .language-selector button:hover,.language-selector button[aria-pressed="true"]{background:var(--accent);color:#fff}
@@ -29,7 +30,7 @@ html[dir="rtl"] body{font-family:Tahoma,"Segoe UI",Arial,sans-serif}html[dir="rt
 </head>
 <body>
 <main class="page">
-<header><div class="brand" id="brand">LA PALABRA EN CÁPSULAS</div><h1 id="title">¡Sé específico!</h1></header>
+<header><div class="brand" id="brand">LA PALABRA EN CÁPSULAS</div><h1 id="title">¡Sé específico!</h1><p class="bible-reference" id="bibleReference">Cita bíblica: Marcos 10:46–52</p></header>
 <nav class="language-selector" id="languageSelector" aria-label="Selector de idioma"><button type="button" data-lang="es">Español</button><button type="button" data-lang="en">English</button><button type="button" data-lang="zh">中文</button><button type="button" data-lang="fr">Français</button><button type="button" data-lang="it">Italiano</button><button type="button" data-lang="pt">Português</button><button type="button" data-lang="he">עברית</button><button type="button" data-lang="ar">العربية</button><button type="button" data-lang="hi">हिन्दी</button><button type="button" data-lang="ru">Русский</button><button type="button" data-lang="de">Deutsch</button><button type="button" data-lang="ja">日本語</button><button type="button" data-lang="tr">Türkçe</button><button type="button" data-lang="el">Ελληνικά</button><button type="button" data-lang="fa">فارسی</button><button type="button" data-lang="sv">Svenska</button><button type="button" data-lang="ko">한국어</button><button type="button" data-lang="pl">Polski</button><button type="button" data-lang="bn">বাংলা</button></nav>
 <section class="content">
 <img class="illustration" src="./se-especifico.jpg" alt="Una familia reunida en oración">
@@ -250,6 +251,27 @@ const CONTENT = {
     "dir": "ltr"
   }
 };
+const BIBLE_REFERENCES = {
+  "es": "Cita bíblica: Marcos 10:46–52",
+  "en": "Bible reference: Mark 10:46–52",
+  "zh": "圣经经文：马可福音 10:46–52",
+  "fr": "Référence biblique : Marc 10:46–52",
+  "it": "Riferimento biblico: Marco 10:46–52",
+  "pt": "Referência bíblica: Marcos 10:46–52",
+  "he": "מראה מקום: מרקוס 10:46–52",
+  "ar": "المرجع الكتابي: مرقس 10:46–52",
+  "hi": "बाइबल संदर्भ: मरकुस 10:46–52",
+  "ru": "Библейский текст: Марка 10:46–52",
+  "de": "Bibelstelle: Markus 10,46–52",
+  "ja": "聖書箇所：マルコの福音書 10章46–52節",
+  "tr": "Kutsal Kitap ayeti: Markos 10:46–52",
+  "el": "Βιβλική αναφορά: Μάρκος 10:46–52",
+  "fa": "مرجع کتاب مقدس: مرقس ۱۰:۴۶–۵۲",
+  "sv": "Bibelhänvisning: Markus 10:46–52",
+  "ko": "성경 말씀: 마가복음 10:46–52",
+  "pl": "Fragment biblijny: Ewangelia Marka 10:46–52",
+  "bn": "বাইবেলের উদ্ধৃতি: মার্ক ১০:৪৬–৫২"
+};
 const PRAYER_FORM_URLS = {
   "es": "https://forms.gle/ZsJjupodCgNczdTJ8",
   "en": "https://forms.gle/hqcY9MMrwhkRGzeT8",
@@ -272,7 +294,7 @@ const PRAYER_FORM_URLS = {
   "bn": "https://forms.gle/Q277w4gEia172JbNA"
 };
 function saveLanguage(lang){try{localStorage.setItem('lpc-language',lang);localStorage.setItem('user_language',lang)}catch(e){}}
-function setLanguage(lang){if(!CONTENT[lang])lang='es';const t=CONTENT[lang];document.documentElement.lang=lang==='zh'?'zh-CN':lang;document.documentElement.dir=t.dir;document.title=t.title+' — '+t.brand;document.getElementById('brand').textContent=t.brand;document.getElementById('title').textContent=t.title;document.getElementById('bodyText').textContent=t.body;document.getElementById('languageSelector').setAttribute('aria-label',t.selector);document.getElementById('prayerLabel').textContent=t.prayer;const prayerButton=document.querySelector('.prayer-button');prayerButton.href=PRAYER_FORM_URLS[lang]||PRAYER_FORM_URLS.es;prayerButton.setAttribute('aria-label',t.prayer);document.getElementById('backTeach').textContent=t.backTeach;document.getElementById('backMenu').textContent=t.backMenu;document.querySelectorAll('#languageSelector button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.lang===lang?'true':'false'));saveLanguage(lang)}
+function setLanguage(lang){if(!CONTENT[lang])lang='es';const t=CONTENT[lang];document.documentElement.lang=lang==='zh'?'zh-CN':lang;document.documentElement.dir=t.dir;document.title=t.title+' — '+t.brand;document.getElementById('brand').textContent=t.brand;document.getElementById('title').textContent=t.title;document.getElementById('bibleReference').textContent=BIBLE_REFERENCES[lang]||BIBLE_REFERENCES.es;document.getElementById('bodyText').textContent=t.body;document.getElementById('languageSelector').setAttribute('aria-label',t.selector);document.getElementById('prayerLabel').textContent=t.prayer;const prayerButton=document.querySelector('.prayer-button');prayerButton.href=PRAYER_FORM_URLS[lang]||PRAYER_FORM_URLS.es;prayerButton.setAttribute('aria-label',t.prayer);document.getElementById('backTeach').textContent=t.backTeach;document.getElementById('backMenu').textContent=t.backMenu;document.querySelectorAll('#languageSelector button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.lang===lang?'true':'false'));saveLanguage(lang)}
 document.querySelectorAll('#languageSelector button').forEach(b=>b.addEventListener('click',()=>setLanguage(b.dataset.lang)));
 let initial='es';try{const saved=localStorage.getItem('lpc-language')||localStorage.getItem('user_language');if(saved&&CONTENT[saved])initial=saved}catch(e){}const params=new URLSearchParams(location.search);const requested=params.get('lang');if(requested&&CONTENT[requested])initial=requested;setLanguage(initial);
 </script>
