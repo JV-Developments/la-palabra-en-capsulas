@@ -232,6 +232,12 @@ html[dir="rtl"] .back-home a{
 
 <section class="teachings">
   <article class="teaching">
+    <h2 id="specificTitle">¡Sé específico!</h2>
+    <p id="specificDesc">Una reflexión basada en el encuentro de Jesús con Bartimeo: expresa con claridad lo que necesitas y acércate a Dios con fe.</p>
+    <a class="teaching-link" id="specificRead" href="./se-especifico.html">Leer la enseñanza →</a>
+  </article>
+
+  <article class="teaching">
     <h2 id="pastorsTitle">¿Deben trabajar secularmente los pastores?</h2>
     <p id="pastorsDesc">Una reflexión bíblica sobre el trabajo secular de los pastores, su responsabilidad de enseñar la Palabra y el sustento de quienes sirven en la obra de Dios.</p>
     <a class="teaching-link" id="pastorsRead" href="./trabajando-para-Dios-sin-ser-carga.html">Leer la enseñanza →</a>
@@ -560,6 +566,30 @@ const T = {
 
 };
 
+
+// Traducciones de la nueva enseñanza «¡Sé específico!».
+const EXTRA = {
+ es:{title:'¡Sé específico!',desc:'Una reflexión basada en el encuentro de Jesús con Bartimeo: expresa con claridad lo que necesitas y acércate a Dios con fe.',read:'Leer la enseñanza →'},
+ en:{title:'Be Specific!',desc:'A reflection based on Jesus’ encounter with Bartimaeus: clearly express what you need and come to God in faith.',read:'Read the teaching →'},
+ zh:{title:'要具体地表达！',desc:'这篇默想以耶稣与巴底买相遇的故事为基础：清楚地表达你的需要，并凭着信心来到上帝面前。',read:'阅读这篇教导 →'},
+ fr:{title:'Soyez précis !',desc:'Une réflexion inspirée de la rencontre de Jésus avec Bartimée : exprimez clairement ce dont vous avez besoin et approchez-vous de Dieu avec foi.',read:'Lire l’enseignement →'},
+ it:{title:'Sii specifico!',desc:'Una riflessione basata sull’incontro di Gesù con Bartimeo: esprimi chiaramente ciò di cui hai bisogno e avvicinati a Dio con fede.',read:'Leggi l’insegnamento →'},
+ pt:{title:'Seja específico!',desc:'Uma reflexão baseada no encontro de Jesus com Bartimeu: expresse claramente aquilo de que precisa e aproxime-se de Deus com fé.',read:'Leia o ensinamento →'},
+ he:{title:'היו ספציפיים!',desc:'הרהור המבוסס על המפגש של ישוע עם ברטימאוס: הביעו בבירור את מה שאתם צריכים והתקרבו לאלוהים באמונה.',read:'קראו את הלימוד ←'},
+ ar:{title:'كن محددًا!',desc:'تأمل يستند إلى لقاء يسوع مع بارتيماوس: عبّر بوضوح عما تحتاج إليه واقترب من الله بإيمان.',read:'اقرأ التعليم ←'},
+ hi:{title:'स्पष्ट रूप से माँगें!',desc:'यीशु और बार्तिमाई की मुलाकात पर आधारित एक मनन: अपनी आवश्यकता स्पष्ट रूप से व्यक्त करें और विश्वास के साथ परमेश्वर के पास आएँ।',read:'यह शिक्षा पढ़ें →'},
+ ru:{title:'Будьте конкретны!',desc:'Размышление о встрече Иисуса с Вартимеем: ясно скажите, в чём вы нуждаетесь, и с верой обратитесь к Богу.',read:'Прочитать наставление →'},
+ de:{title:'Sei konkret!',desc:'Eine Betrachtung über die Begegnung Jesu mit Bartimäus: Sage klar, was du brauchst, und wende dich im Glauben an Gott.',read:'Die Lehre lesen →'},
+ ja:{title:'具体的に求めましょう！',desc:'イエスとバルティマイの出会いに基づく黙想です。必要としていることをはっきり伝え、信仰をもって神に近づきましょう。',read:'教えを読む →'},
+ tr:{title:'Açık ve Belirgin Olun!',desc:'İsa’nın Bartimay ile karşılaşmasına dayanan bir düşünce: İhtiyacınızı açıkça dile getirin ve imanla Tanrı’ya yaklaşın.',read:'Öğretiyi oku →'},
+ el:{title:'Να είστε συγκεκριμένοι!',desc:'Ένας στοχασμός βασισμένος στη συνάντηση του Ιησού με τον Βαρτιμαίο: εκφράστε καθαρά την ανάγκη σας και πλησιάστε τον Θεό με πίστη.',read:'Διαβάστε τη διδασκαλία →'},
+ fa:{title:'مشخص و روشن درخواست کنید!',desc:'تأملی بر اساس دیدار عیسی با بارتیمائوس: نیاز خود را روشن بیان کنید و با ایمان به خدا نزدیک شوید.',read:'خواندن این آموزش ←'},
+ sv:{title:'Var tydlig!',desc:'En reflektion utifrån Jesu möte med Bartimaios: uttryck tydligt vad du behöver och närma dig Gud i tro.',read:'Läs undervisningen →'},
+ ko:{title:'구체적으로 구하십시오!',desc:'예수님과 바디매오의 만남을 바탕으로 한 묵상입니다. 필요한 것을 분명히 표현하고 믿음으로 하나님께 나아가십시오.',read:'가르침 읽기 →'},
+ pl:{title:'Bądź konkretny!',desc:'Refleksja oparta na spotkaniu Jezusa z Bartymeuszem: jasno wyraź, czego potrzebujesz, i z wiarą przyjdź do Boga.',read:'Przeczytaj nauczanie →'},
+ bn:{title:'স্পষ্টভাবে বলুন!',desc:'যিশু ও বার্তীময়ের সাক্ষাতের ওপর ভিত্তি করে একটি চিন্তামূলক শিক্ষা: আপনার প্রয়োজন স্পষ্টভাবে প্রকাশ করুন এবং বিশ্বাসের সঙ্গে ঈশ্বরের কাছে আসুন।',read:'শিক্ষাটি পড়ুন →'}
+};
+
 function syncLanguageLinks(lang){
   document.querySelectorAll('a[href]').forEach(a=>{
     try{
@@ -598,6 +628,9 @@ function setLanguage(lang){
   document.getElementById("cardTitle").textContent = t.cardTitle;
   document.getElementById("cardDesc").textContent = t.cardDesc;
   document.getElementById("read").textContent = t.read;
+  document.getElementById("specificTitle").textContent = EXTRA[lang].title;
+  document.getElementById("specificDesc").textContent = EXTRA[lang].desc;
+  document.getElementById("specificRead").textContent = EXTRA[lang].read;
   document.getElementById("back").textContent = t.back;
 
   document.getElementById("languageSelector").setAttribute(
