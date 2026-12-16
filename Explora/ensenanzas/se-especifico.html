@@ -250,8 +250,29 @@ const CONTENT = {
     "dir": "ltr"
   }
 };
+const PRAYER_FORM_URLS = {
+  "es": "https://forms.gle/ZsJjupodCgNczdTJ8",
+  "en": "https://forms.gle/hqcY9MMrwhkRGzeT8",
+  "zh": "https://forms.gle/yWXkd5o91gETX7Af9",
+  "fr": "https://forms.gle/9osCSoe8abwmJeu7A",
+  "it": "https://forms.gle/CMCDJgjEfRMJif7h9",
+  "pt": "https://forms.gle/45BhvB5mn9iKJqPJ8",
+  "he": "https://forms.gle/wep5JT23wb4WQu1G9",
+  "ar": "https://forms.gle/2gZ1mkFvjir2LYXd8",
+  "hi": "https://forms.gle/qTf37pRyPCWdakDT7",
+  "ru": "https://forms.gle/k3Rrj6Xo6VMhPjNX7",
+  "de": "https://forms.gle/a4KgSgfm4HDMDknw6",
+  "ja": "https://forms.gle/UBV4E7CFSYGu8N4y7",
+  "tr": "https://forms.gle/7TRihGgHaAX8jfNg7",
+  "el": "https://forms.gle/aA7ZgSm69FuU15Zq5",
+  "fa": "https://forms.gle/s9bZDQFeizwK23nt9",
+  "sv": "https://forms.gle/XXmitbYgqRosHAqF6",
+  "ko": "https://forms.gle/nNGUYPHRKcpLegqk9",
+  "pl": "https://forms.gle/rZdngbMwFM9v72D18",
+  "bn": "https://forms.gle/Q277w4gEia172JbNA"
+};
 function saveLanguage(lang){try{localStorage.setItem('lpc-language',lang);localStorage.setItem('user_language',lang)}catch(e){}}
-function setLanguage(lang){if(!CONTENT[lang])lang='es';const t=CONTENT[lang];document.documentElement.lang=lang==='zh'?'zh-CN':lang;document.documentElement.dir=t.dir;document.title=t.title+' — '+t.brand;document.getElementById('brand').textContent=t.brand;document.getElementById('title').textContent=t.title;document.getElementById('bodyText').textContent=t.body;document.getElementById('languageSelector').setAttribute('aria-label',t.selector);document.getElementById('prayerLabel').textContent=t.prayer;document.querySelector('.prayer-button').setAttribute('aria-label',t.prayer);document.getElementById('backTeach').textContent=t.backTeach;document.getElementById('backMenu').textContent=t.backMenu;document.querySelectorAll('#languageSelector button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.lang===lang?'true':'false'));saveLanguage(lang)}
+function setLanguage(lang){if(!CONTENT[lang])lang='es';const t=CONTENT[lang];document.documentElement.lang=lang==='zh'?'zh-CN':lang;document.documentElement.dir=t.dir;document.title=t.title+' — '+t.brand;document.getElementById('brand').textContent=t.brand;document.getElementById('title').textContent=t.title;document.getElementById('bodyText').textContent=t.body;document.getElementById('languageSelector').setAttribute('aria-label',t.selector);document.getElementById('prayerLabel').textContent=t.prayer;const prayerButton=document.querySelector('.prayer-button');prayerButton.href=PRAYER_FORM_URLS[lang]||PRAYER_FORM_URLS.es;prayerButton.setAttribute('aria-label',t.prayer);document.getElementById('backTeach').textContent=t.backTeach;document.getElementById('backMenu').textContent=t.backMenu;document.querySelectorAll('#languageSelector button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.lang===lang?'true':'false'));saveLanguage(lang)}
 document.querySelectorAll('#languageSelector button').forEach(b=>b.addEventListener('click',()=>setLanguage(b.dataset.lang)));
 let initial='es';try{const saved=localStorage.getItem('lpc-language')||localStorage.getItem('user_language');if(saved&&CONTENT[saved])initial=saved}catch(e){}const params=new URLSearchParams(location.search);const requested=params.get('lang');if(requested&&CONTENT[requested])initial=requested;setLanguage(initial);
 </script>
