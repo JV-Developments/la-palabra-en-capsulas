@@ -6,7 +6,7 @@
 <meta name="description" content="Reflexiones sobre la oración y la importancia de hablar con Dios. La Palabra en Cápsulas.">
 <title>Oración — La Palabra en Cápsulas</title>
 
-<style>
+<link rel="preconnect" href="https://fonts.googleapis.com">\n<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>\n<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">\n<style>
 :root {
   --text: #252525;
   --muted: #666;
@@ -26,7 +26,7 @@ body {
   padding: 0;
   background: var(--bg);
   color: var(--text);
-  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  font-family: "Inter", "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
   font-size: 17px;
   line-height: 1.8;
 }
@@ -68,7 +68,7 @@ h1 {
 }
 
 .language-selector button {
-  font: 600 14px "Segoe UI", Tahoma, sans-serif;
+  font: 600 14px "Inter", "Segoe UI", Tahoma, sans-serif;
   color: var(--accent);
   background: transparent;
   border: 1px solid #b9c2ce;
@@ -246,6 +246,13 @@ html[dir="rtl"] .article-card p {
     <button type="button" data-lang="bn" aria-pressed="false">বাংলা</button>
   </nav>
 
+
+  <article class="article-card">
+    <h2 data-i18n="newCardTitle">Orando a Dios siempre</h2>
+    <p data-i18n="newCardDesc">Cada miércoles y domingo oramos por los suscritos de LPC. Todos necesitamos la oración; si oramos unos por otros, contribuimos a un mundo mejor. Ora también por mí.</p>
+    <a class="read-link" href="orando-a-Dios-siempre.html" data-i18n="newCardRead">Leer →</a>
+  </article>
+
   <article class="article-card">
     <h2 data-i18n="cardTitle">La Importancia de Orar</h2>
 
@@ -279,8 +286,11 @@ const translations = {
     back: "← Volver al Menú",
     pageTitle: "Oración — La Palabra en Cápsulas",
     description: "Reflexiones sobre la oración y la importancia de hablar con Dios. La Palabra en Cápsulas.",
-    dir: "ltr"
-  },
+    dir: "ltr",
+    newCardTitle: 'Orando a Dios siempre',
+    newCardDesc: 'Cada miércoles y domingo oramos por los suscritos de LPC. Todos necesitamos la oración; si oramos unos por otros, contribuimos a un mundo mejor. Ora también por mí.',
+    newCardRead: 'Leer →'
+    },
 
   en: {
     title: "Prayer",
@@ -291,8 +301,11 @@ const translations = {
     back: "← Back to Menu",
     pageTitle: "Prayer — The Word in Capsules",
     description: "Reflections on prayer and the importance of speaking with God. The Word in Capsules.",
-    dir: "ltr"
-  },
+    dir: "ltr",
+    newCardTitle: 'Always Praying to God',
+    newCardDesc: 'Every Wednesday and Sunday, we pray for LPC subscribers. We all need prayer; praying for one another helps make the world better. Please pray for me, too.',
+    newCardRead: 'Read →'
+    },
 
   zh: {
     title: "祷告",
@@ -303,8 +316,11 @@ const translations = {
     back: "← 返回菜单",
     pageTitle: "祷告 — 胶囊中的圣言",
     description: "关于祷告以及与上帝交谈的重要性的默想。胶囊中的圣言。",
-    dir: "ltr"
-  },
+    dir: "ltr",
+    newCardTitle: '常常向上帝祷告',
+    newCardDesc: '每逢星期三和星期日，我们都会为 LPC 的订阅者祷告。我们都需要祷告；彼此代祷能让世界变得更美好。也请为我祷告。',
+    newCardRead: '阅读 →'
+    },
 
   fr: {
     title: "Prière",
@@ -315,8 +331,11 @@ const translations = {
     back: "← Retour au menu",
     pageTitle: "Prière — La Parole en Capsules",
     description: "Réflexions sur la prière et l’importance de parler à Dieu. La Parole en Capsules.",
-    dir: "ltr"
-  },
+    dir: "ltr",
+    newCardTitle: 'Prier Dieu en tout temps',
+    newCardDesc: 'Chaque mercredi et dimanche, nous prions pour les abonnés de LPC. Nous avons tous besoin de prière ; prier les uns pour les autres contribue à rendre le monde meilleur. Priez aussi pour moi.',
+    newCardRead: 'Lire →'
+    },
 
   it: {
     title: "Preghiera",
@@ -327,8 +346,11 @@ const translations = {
     back: "← Torna al menu",
     pageTitle: "Preghiera — La Parola in Capsule",
     description: "Riflessioni sulla preghiera e sull’importanza di parlare con Dio. La Parola in Capsule.",
-    dir: "ltr"
-  },
+    dir: "ltr",
+    newCardTitle: 'Pregare Dio sempre',
+    newCardDesc: 'Ogni mercoledì e domenica preghiamo per gli iscritti a LPC. Tutti abbiamo bisogno della preghiera; pregare gli uni per gli altri contribuisce a rendere il mondo migliore. Pregate anche per me.',
+    newCardRead: 'Leggi →'
+    },
 
   pt: {
     title: "Oração",
@@ -339,8 +361,11 @@ const translations = {
     back: "← Voltar ao menu",
     pageTitle: "Oração — A Palavra em Cápsulas",
     description: "Reflexões sobre a oração e a importância de falar com Deus. A Palavra em Cápsulas.",
-    dir: "ltr"
-  },
+    dir: "ltr",
+    newCardTitle: 'Orando sempre a Deus',
+    newCardDesc: 'Todas as quartas-feiras e domingos, oramos pelos inscritos na LPC. Todos precisamos de oração; orar uns pelos outros contribui para um mundo melhor. Orem também por mim.',
+    newCardRead: 'Ler →'
+    },
 
   he: {
     title: "תפילה",
@@ -351,8 +376,11 @@ const translations = {
     back: "חזרה לתפריט ←",
     pageTitle: "תפילה — דבר אלוהים בתמצית",
     description: "הרהורים על תפילה ועל החשיבות שבשיחה עם אלוהים.",
-    dir: "rtl"
-  },
+    dir: "rtl",
+    newCardTitle: 'מתפללים לאלוהים תמיד',
+    newCardDesc: 'בכל יום רביעי וראשון אנו מתפללים למען מנויי LPC. כולנו זקוקים לתפילה; תפילה איש למען רעהו תורמת לעולם טוב יותר. התפללו גם למעני.',
+    newCardRead: 'לקריאה ←'
+    },
 
   ar: {
     title: "الصلاة",
@@ -363,8 +391,11 @@ const translations = {
     back: "العودة إلى القائمة ←",
     pageTitle: "الصلاة — كلمة الله في كبسولات",
     description: "تأملات حول الصلاة وأهمية التحدث مع الله.",
-    dir: "rtl"
-  },
+    dir: "rtl",
+    newCardTitle: 'مواظبة الصلاة إلى الله',
+    newCardDesc: 'كل يوم أربعاء وأحد نصلي من أجل مشتركي LPC. نحن جميعًا بحاجة إلى الصلاة؛ والصلاة بعضنا من أجل بعض تساهم في عالم أفضل. صلّوا من أجلي أيضًا.',
+    newCardRead: 'اقرأ ←'
+    },
 
   hi: {
     title: "प्रार्थना",
@@ -375,8 +406,11 @@ const translations = {
     back: "← मेनू पर वापस जाएँ",
     pageTitle: "प्रार्थना — कैप्सूल में परमेश्वर का वचन",
     description: "प्रार्थना और परमेश्वर से बात करने के महत्व पर चिंतन।",
-    dir: "ltr"
-  },
+    dir: "ltr",
+    newCardTitle: 'हमेशा परमेश्वर से प्रार्थना करें',
+    newCardDesc: 'हर बुधवार और रविवार को हम LPC के सदस्यों के लिए प्रार्थना करते हैं। हम सभी को प्रार्थना की आवश्यकता है; एक-दूसरे के लिए प्रार्थना करने से दुनिया बेहतर बनती है। मेरे लिए भी प्रार्थना करें।',
+    newCardRead: 'पढ़ें →'
+    },
 
   ru: {
     title: "Молитва",
@@ -387,8 +421,11 @@ const translations = {
     back: "← Вернуться в меню",
     pageTitle: "Молитва — Слово Божье в капсулах",
     description: "Размышления о молитве и важности общения с Богом.",
-    dir: "ltr"
-  },
+    dir: "ltr",
+    newCardTitle: 'Всегда молитесь Богу',
+    newCardDesc: 'Каждую среду и воскресенье мы молимся за подписчиков LPC. Всем нам нужна молитва; молитва друг за друга помогает сделать мир лучше. Помолитесь и обо мне.',
+    newCardRead: 'Читать →'
+    },
 
   de: {
     title: "Gebet",
@@ -399,8 +436,11 @@ const translations = {
     back: "← Zurück zum Menü",
     pageTitle: "Gebet — Das Wort in Kapseln",
     description: "Gedanken über das Gebet und die Bedeutung des Gesprächs mit Gott.",
-    dir: "ltr"
-  },
+    dir: "ltr",
+    newCardTitle: 'Immer zu Gott beten',
+    newCardDesc: 'Jeden Mittwoch und Sonntag beten wir für die Abonnenten von LPC. Wir alle brauchen Gebet; wenn wir füreinander beten, wird die Welt besser. Betet auch für mich.',
+    newCardRead: 'Lesen →'
+    },
 
   ja: {
     title: "祈り",
@@ -411,8 +451,11 @@ const translations = {
     back: "← メニューに戻る",
     pageTitle: "祈り — カプセルに込められた神の言葉",
     description: "祈りと神に語りかけることの大切さについての考察。",
-    dir: "ltr"
-  },
+    dir: "ltr",
+    newCardTitle: 'いつも神に祈る',
+    newCardDesc: '毎週水曜日と日曜日に、LPCの購読者のために祈っています。私たちは皆、祈りを必要としています。互いのために祈ることで、世界はより良くなります。私のためにも祈ってください。',
+    newCardRead: '読む →'
+    },
 
   tr: {
     title: "Dua",
@@ -423,8 +466,11 @@ const translations = {
     back: "← Menüye dön",
     pageTitle: "Dua — Kapsüller İçinde Tanrı'nın Sözü",
     description: "Dua ve Tanrı ile konuşmanın önemi üzerine düşünceler. Kapsüller İçinde Tanrı'nın Sözü.",
-    dir: "ltr"
-  },
+    dir: "ltr",
+    newCardTitle: 'Her Zaman Tanrı’ya Dua Etmek',
+    newCardDesc: 'Her çarşamba ve pazar günü LPC aboneleri için dua ediyoruz. Hepimizin duaya ihtiyacı var; birbirimiz için dua etmek daha iyi bir dünyaya katkı sağlar. Benim için de dua edin.',
+    newCardRead: 'Oku →'
+    },
 
   el: {
     title: "Προσευχή",
@@ -435,8 +481,11 @@ const translations = {
     back: "← Επιστροφή στο Μενού",
     pageTitle: "Προσευχή — Ο Λόγος του Θεού σε Κάψουλες",
     description: "Στοχασμοί για την προσευχή και τη σημασία της επικοινωνίας με τον Θεό. Ο Λόγος του Θεού σε Κάψουλες.",
-    dir: "ltr"
-  },
+    dir: "ltr",
+    newCardTitle: 'Να προσευχόμαστε πάντοτε στον Θεό',
+    newCardDesc: 'Κάθε Τετάρτη και Κυριακή προσευχόμαστε για τους συνδρομητές του LPC. Όλοι χρειαζόμαστε προσευχή· όταν προσευχόμαστε ο ένας για τον άλλον, συμβάλλουμε σε έναν καλύτερο κόσμο. Προσευχηθείτε και για μένα.',
+    newCardRead: 'Διαβάστε →'
+    },
 
   fa: {
     title: "دعا",
@@ -447,8 +496,11 @@ const translations = {
     back: "بازگشت به منو ←",
     pageTitle: "دعا — کلام خدا در کپسول‌ها",
     description: "تأملاتی درباره دعا و اهمیت گفتگو با خدا. کلام خدا در کپسول‌ها.",
-    dir: "rtl"
-  },
+    dir: "rtl",
+    newCardTitle: 'همیشه به درگاه خدا دعا کنید',
+    newCardDesc: 'هر چهارشنبه و یکشنبه برای مشترکان LPC دعا می‌کنیم. همه ما به دعا نیاز داریم؛ دعا برای یکدیگر به ساختن جهانی بهتر کمک می‌کند. لطفاً برای من هم دعا کنید.',
+    newCardRead: 'خواندن ←'
+    },
 
   sv: {
     title: "Bön",
@@ -459,8 +511,11 @@ const translations = {
     back: "← Tillbaka till menyn",
     pageTitle: "Bön — Ordet i kapslar",
     description: "Reflektioner över bönen och vikten av att tala med Gud. Ordet i kapslar.",
-    dir: "ltr"
-  },
+    dir: "ltr",
+    newCardTitle: 'Be alltid till Gud',
+    newCardDesc: 'Varje onsdag och söndag ber vi för LPC:s prenumeranter. Vi behöver alla förbön; när vi ber för varandra bidrar vi till en bättre värld. Be också för mig.',
+    newCardRead: 'Läs →'
+    },
 
   ko: {
     title: "기도",
@@ -471,8 +526,11 @@ const translations = {
     back: "← 메뉴로 돌아가기",
     pageTitle: "기도 — 캡슐 속 하나님의 말씀",
     description: "기도와 하나님과 대화하는 것의 중요성에 대한 묵상. 캡슐 속 하나님의 말씀.",
-    dir: "ltr"
-  },
+    dir: "ltr",
+    newCardTitle: '항상 하나님께 기도하기',
+    newCardDesc: '매주 수요일과 일요일에 LPC 구독자를 위해 기도합니다. 우리 모두에게 기도가 필요합니다. 서로를 위해 기도하면 더 나은 세상을 만드는 데 도움이 됩니다. 저를 위해서도 기도해 주세요.',
+    newCardRead: '읽기 →'
+    },
 
   pl: {
     title: "Modlitwa",
@@ -483,8 +541,11 @@ const translations = {
     back: "← Powrót do menu",
     pageTitle: "Modlitwa — Słowo w Kapsułkach",
     description: "Refleksje na temat modlitwy i znaczenia rozmowy z Bogiem. Słowo w Kapsułkach.",
-    dir: "ltr"
-  },
+    dir: "ltr",
+    newCardTitle: 'Zawsze módlmy się do Boga',
+    newCardDesc: 'W każdą środę i niedzielę modlimy się za subskrybentów LPC. Wszyscy potrzebujemy modlitwy; modląc się jedni za drugich, pomagamy tworzyć lepszy świat. Módlcie się także za mnie.',
+    newCardRead: 'Czytaj →'
+    },
 
   bn: {
     title: "প্রার্থনা",
@@ -495,8 +556,11 @@ const translations = {
     back: "← মেনুতে ফিরে যান",
     pageTitle: "প্রার্থনা — ক্যাপসুলে ঈশ্বরের বাক্য",
     description: "প্রার্থনা এবং ঈশ্বরের সঙ্গে কথা বলার গুরুত্ব নিয়ে ভাবনা। ক্যাপসুলে ঈশ্বরের বাক্য।",
-    dir: "ltr"
-  }
+    dir: "ltr",
+    newCardTitle: 'সর্বদা ঈশ্বরের কাছে প্রার্থনা করুন',
+    newCardDesc: 'প্রতি বুধবার ও রবিবার আমরা LPC-এর গ্রাহকদের জন্য প্রার্থনা করি। আমাদের সবারই প্রার্থনা প্রয়োজন; একে অপরের জন্য প্রার্থনা করলে পৃথিবী আরও সুন্দর হয়। আমার জন্যও প্রার্থনা করুন।',
+    newCardRead: 'পড়ুন →'
+    }
 };
 
 function setLanguage(lang) {
