@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Una invitación a orar unos por otros y a mantener una vida de oración. La Palabra en Cápsulas.">
+<title>Orando a Dios siempre — La Palabra en Cápsulas</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --text:#252525; --muted:#666; --accent:#17365D;
+  --paper:#F8F4EC; --bg:#f2f0ec; --gold:#B99A59;
+}
+* { box-sizing:border-box; }
+body {
+  margin:0; padding:0; background:var(--bg); color:var(--text);
+  font-family:"Inter","Segoe UI",Tahoma,sans-serif; font-size:17px; line-height:1.8;
+}
+.page {
+  width:900px; max-width:calc(100% - 40px); margin:42px auto;
+  padding:48px 64px 42px; background:var(--paper); border-radius:5px;
+  box-shadow:0 4px 18px rgba(0,0,0,.07);
+}
+h1,h2 { font-family:Georgia,"Times New Roman",serif; color:var(--accent); }
+h1 { margin:0 0 10px; font-size:38px; line-height:1.2; text-align:center; }
+.intro { margin:0 0 25px; color:var(--muted); text-align:center; font-size:17px; }
+.language-selector { display:flex; justify-content:center; gap:8px; flex-wrap:wrap; margin:0 auto 32px; }
+.language-selector button {
+  font:600 13px "Inter","Segoe UI",Tahoma,sans-serif; color:var(--accent);
+  background:transparent; border:1px solid #b9c2ce; border-radius:20px;
+  padding:6px 12px; cursor:pointer;
+}
+.language-selector button:hover,.language-selector button[aria-pressed="true"] {
+  background:var(--accent); color:#fff; border-color:var(--accent);
+}
+.content { background:#fff; border-left:5px solid var(--accent); padding:28px 32px; }
+.content p { margin:0 0 22px; font-size:17px; line-height:1.85; }
+.content p:last-child { margin-bottom:0; }
+.prayer-cta { text-align:center; margin:34px 0 32px; }
+.prayer-button {
+  display:inline-block; padding:12px 27px; border-radius:30px;
+  background:#17365D; color:#F8F4EC; border:2px solid var(--gold);
+  box-shadow:0 3px 9px rgba(0,0,0,.16);
+  font-family:Georgia,"Times New Roman",serif; font-size:20px; font-weight:700;
+  text-decoration:none; transition:transform .2s, background .2s;
+}
+.prayer-button:hover { background:#244c78; transform:translateY(-2px); }
+.bottom-nav { padding-top:23px; border-top:1px solid #d9d9d9; text-align:center; }
+.bottom-nav a { color:var(--accent); text-decoration:none; font-weight:700; }
+.bottom-nav a:hover { text-decoration:underline; }
+a:focus-visible,button:focus-visible { outline:3px solid var(--gold); outline-offset:3px; }
+html[dir="rtl"] body { font-family:Tahoma,Arial,sans-serif; }
+html[dir="rtl"] .content { direction:rtl; text-align:right; border-left:0; border-right:5px solid var(--accent); }
+html[dir="rtl"] .prayer-cta,html[dir="rtl"] .bottom-nav { direction:rtl; }
+@media(max-width:700px) {
+  .page { width:auto; max-width:none; margin:0; padding:32px 20px; border-radius:0; box-shadow:none; }
+  h1 { font-size:31px; }
+  .content { padding:22px 20px; border-left-width:4px; }
+  html[dir="rtl"] .content { border-right-width:4px; }
+  .content p { font-size:16px; }
+  .prayer-button { max-width:100%; font-size:18px; padding:11px 20px; }
+}
+</style>
+</head>
+<body>
+<main class="page">
+  <h1 id="page-title">Orando a Dios siempre</h1>
+  <p class="intro" id="intro">Una invitación a orar unos por otros y a mantener una vida de oración.</p>
+  <nav class="language-selector" aria-label="Language selector">
+    <button type="button" data-lang="es" aria-pressed="true">Español</button>
+<button type="button" data-lang="en" aria-pressed="false">English</button>
+<button type="button" data-lang="zh" aria-pressed="false">中文</button>
+<button type="button" data-lang="fr" aria-pressed="false">Français</button>
+<button type="button" data-lang="it" aria-pressed="false">Italiano</button>
+<button type="button" data-lang="pt" aria-pressed="false">Português</button>
+<button type="button" data-lang="he" aria-pressed="false">עברית</button>
+<button type="button" data-lang="ar" aria-pressed="false">العربية</button>
+<button type="button" data-lang="hi" aria-pressed="false">हिन्दी</button>
+<button type="button" data-lang="ru" aria-pressed="false">Русский</button>
+<button type="button" data-lang="de" aria-pressed="false">Deutsch</button>
+<button type="button" data-lang="ja" aria-pressed="false">日本語</button>
+<button type="button" data-lang="tr" aria-pressed="false">Türkçe</button>
+<button type="button" data-lang="el" aria-pressed="false">Ελληνικά</button>
+<button type="button" data-lang="fa" aria-pressed="false">فارسی</button>
+<button type="button" data-lang="sv" aria-pressed="false">Svenska</button>
+<button type="button" data-lang="ko" aria-pressed="false">한국어</button>
+<button type="button" data-lang="pl" aria-pressed="false">Polski</button>
+<button type="button" data-lang="bn" aria-pressed="false">বাংলা</button>
+  </nav>
+  <!-- La imagen ora-por-mi.png se incorporará en cuanto se reciba el archivo original. -->
+  <article class="content">
+    <p id="paragraph-one">Cada miércoles y domingo elevamos oración por todos los suscritos de LPC. En realidad, todos la necesitamos y, si lo hacemos, tendremos un mundo mejor. Así que oren por mí también.</p>
+    <p id="paragraph-two">Para hacer mi parte, si deseas que oremos por ti, solo escribe tu correo electrónico en el enlace de abajo y así procederemos a orar. Y no olvides adjuntar tu semilla de apoyo a este ministerio de evangelismo y enseñanza.</p>
+  </article>
+  <div class="prayer-cta">
+    <a class="prayer-button" id="prayer-button" href="https://forms.gle/ZsJjupodCgNczdTJ8" target="_blank" rel="noopener noreferrer">Sí, quiero oración</a>
+  </div>
+  <nav class="bottom-nav">
+    <a id="back-link" href="index.html">← Volver a Oración</a>
+  </nav>
+</main>
+<script>
+const prayerFormUrls = {
+  es: 'https://forms.gle/ZsJjupodCgNczdTJ8',
+  en: 'https://forms.gle/hqcY9MMrwhkRGzeT8',
+  zh: 'https://forms.gle/yWXkd5o91gETX7Af9',
+  fr: 'https://forms.gle/9osCSoe8abwmJeu7A',
+  it: 'https://forms.gle/CMCDJgjEfRMJif7h9',
+  pt: 'https://forms.gle/45BhvB5mn9iKJqPJ8',
+  he: 'https://forms.gle/wep5JT23wb4WQu1G9',
+  ar: 'https://forms.gle/2gZ1mkFvjir2LYXd8',
+  hi: 'https://forms.gle/qTf37pRyPCWdakDT7',
+  ru: 'https://forms.gle/k3Rrj6Xo6VMhPjNX7',
+  de: 'https://forms.gle/a4KgSgfm4HDMDknw6',
+  ja: 'https://forms.gle/UBV4E7CFSYGu8N4y7',
+  tr: 'https://forms.gle/7TRihGgHaAX8jfNg7',
+  el: 'https://forms.gle/aA7ZgSm69FuU15Zq5',
+  fa: 'https://forms.gle/s9bZDQFeizwK23nt9',
+  sv: 'https://forms.gle/XXmitbYgqRosHAqF6',
+  ko: 'https://forms.gle/nNGUYPHRKcpLegqk9',
+  pl: 'https://forms.gle/rZdngbMwFM9v72D18',
+  bn: 'https://forms.gle/Q277w4gEia172JbNA'
+};
+const translations = {
+  es: {
+    title: 'Orando a Dios siempre',
+    intro: 'Cada miércoles y domingo oramos por los suscritos de LPC. Todos necesitamos la oración; si oramos unos por otros, contribuimos a un mundo mejor. Ora también por mí.',
+    button: 'Sí, quiero oración',
+    pageTitle: 'Orando a Dios siempre — La Palabra en Cápsulas',
+    p1: 'Cada miércoles y domingo elevamos oración por todos los suscritos de LPC. En realidad, todos la necesitamos y, si lo hacemos, tendremos un mundo mejor. Así que oren por mí también.',
+    p2: 'Para hacer mi parte, si deseas que oremos por ti, solo escribe tu correo electrónico en el enlace de abajo y así procederemos a orar. Y no olvides adjuntar tu semilla de apoyo a este ministerio de evangelismo y enseñanza.',
+    back: 'Volver a Oración',
+    description: 'Una invitación a orar unos por otros y a mantener una vida de oración. La Palabra en Cápsulas.',
+    dir: ltr
+  },
+  en: {
+    title: 'Always Praying to God',
+    intro: 'Every Wednesday and Sunday, we pray for everyone subscribed to LPC. We all need prayer; when we pray for one another, we help make the world a better place. So please pray for me, too.',
+    button: 'Yes, I would like prayer',
+    pageTitle: 'Always Praying to God — The Word in Capsules',
+    p1: 'Every Wednesday and Sunday, we pray for everyone subscribed to LPC. In truth, we all need prayer, and when we pray for one another, we can help make the world a better place. So please pray for me, too.',
+    p2: 'To do my part, if you would like us to pray for you, simply enter your email address using the link below, and we will pray for you. And please remember to include your gift of support for this ministry of evangelism and teaching.',
+    back: 'Back to Prayer',
+    description: 'An invitation to pray for one another and maintain a life of prayer. The Word in Capsules.',
+    dir: ltr
+  },
+  zh: {
+    title: '常常向上帝祷告',
+    intro: '每逢星期三和星期日，我们都会为 LPC 的订阅者祷告。其实，我们每个人都需要祷告；若彼此代祷，世界就会变得更美好。所以，也请为我祷告。',
+    button: '是的，我想接受祷告',
+    pageTitle: '常常向上帝祷告 — 胶囊中的圣言',
+    p1: '每逢星期三和星期日，我们都会为 LPC 的所有订阅者祷告。事实上，我们每个人都需要祷告；如果彼此代祷，我们就能让世界变得更美好。所以，也请为我祷告。',
+    p2: '为了尽我的一份心力，如果您希望我们为您祷告，只需点击下方链接填写您的电子邮箱，我们就会为您祷告。也请记得为这个传福音和教导的事工献上您的支持。',
+    back: '返回祷告栏目',
+    description: 'Una invitación a orar unos por otros y a mantener una vida de oración. La Palabra en Cápsulas.',
+    dir: ltr
+  },
+  fr: {
+    title: 'Prier Dieu en tout temps',
+    intro: 'Chaque mercredi et dimanche, nous prions pour toutes les personnes abonnées à LPC. Nous avons tous besoin de prière ; en priant les uns pour les autres, nous contribuons à rendre le monde meilleur. Priez donc aussi pour moi.',
+    button: 'Oui, je souhaite recevoir une prière',
+    pageTitle: 'Prier Dieu en tout temps — La Parole en Capsules',
+    p1: 'Chaque mercredi et dimanche, nous prions pour toutes les personnes abonnées à LPC. En réalité, nous avons tous besoin de prière et, si nous prions les uns pour les autres, nous contribuerons à rendre le monde meilleur. Priez donc aussi pour moi.',
+    p2: 'Pour apporter ma contribution, si vous souhaitez que nous priions pour vous, il vous suffit d’indiquer votre adresse e-mail dans le lien ci-dessous ; nous prierons alors pour vous. N’oubliez pas non plus d’apporter votre soutien à ce ministère d’évangélisation et d’enseignement.',
+    back: 'Retour à la rubrique Prière',
+    description: 'Una invitación a orar unos por otros y a mantener una vida de oración. La Palabra en Cápsulas.',
+    dir: ltr
+  },
+  it: {
+    title: 'Pregare Dio sempre',
+    intro: 'Ogni mercoledì e domenica preghiamo per tutti gli iscritti a LPC. Tutti abbiamo bisogno della preghiera; pregando gli uni per gli altri possiamo contribuire a rendere il mondo migliore. Pregate quindi anche per me.',
+    button: 'Sì, desidero una preghiera',
+    pageTitle: 'Pregare Dio sempre — La Parola in Capsule',
+    p1: 'Ogni mercoledì e domenica preghiamo per tutti gli iscritti a LPC. In realtà, tutti abbiamo bisogno della preghiera e, se preghiamo gli uni per gli altri, avremo un mondo migliore. Quindi pregate anche per me.',
+    p2: 'Per fare la mia parte, se desideri che preghiamo per te, inserisci semplicemente il tuo indirizzo e-mail nel link qui sotto e provvederemo a pregare. E non dimenticare di accompagnare la richiesta con il tuo contributo a questo ministero di evangelizzazione e insegnamento.',
+    back: 'Torna alla sezione Preghiera',
+    description: 'Una invitación a orar unos por otros y a mantener una vida de oración. La Palabra en Cápsulas.',
+    dir: ltr
+  },
+  pt: {
+    title: 'Orando sempre a Deus',
+    intro: 'Todas as quartas-feiras e domingos, oramos por todos os inscritos na LPC. Todos precisamos de oração; quando oramos uns pelos outros, contribuímos para um mundo melhor. Portanto, orem também por mim.',
+    button: 'Sim, quero oração',
+    pageTitle: 'Orando sempre a Deus — A Palavra em Cápsulas',
+    p1: 'Todas as quartas-feiras e domingos, elevamos orações por todos os inscritos na LPC. Na verdade, todos precisamos de oração e, se orarmos uns pelos outros, teremos um mundo melhor. Portanto, orem também por mim.',
+    p2: 'Para fazer a minha parte, se você deseja que oremos por você, basta escrever seu endereço de e-mail no link abaixo e assim procederemos com a oração. E não se esqueça de acrescentar sua contribuição de apoio a este ministério de evangelização e ensino.',
+    back: 'Voltar à seção Oração',
+    description: 'Una invitación a orar unos por otros y a mantener una vida de oración. La Palabra en Cápsulas.',
+    dir: ltr
+  },
+  he: {
+    title: 'מתפללים לאלוהים תמיד',
+    intro: 'בכל יום רביעי וראשון אנו מתפללים למען כל מנויי LPC. כולנו זקוקים לתפילה; כשאנו מתפללים איש למען רעהו, אנו תורמים לעולם טוב יותר. לכן, אנא התפללו גם למעני.',
+    button: 'כן, אני רוצה תפילה',
+    pageTitle: 'מתפללים לאלוהים תמיד — דבר אלוהים בתמצית',
+    p1: 'בכל יום רביעי וראשון אנו נושאים תפילה למען כל מנויי LPC. למעשה, כולנו זקוקים לתפילה, ואם נתפלל איש למען רעהו, נוכל ליצור עולם טוב יותר. לכן, אנא התפללו גם למעני.',
+    p2: 'כדי לעשות את חלקי, אם תרצו שנתפלל למענכם, פשוט כתבו את כתובת הדוא״ל שלכם בקישור שלמטה, וכך נוכל להתפלל עבורכם. ואל תשכחו לצרף את תרומת התמיכה שלכם למפעל הבישור וההוראה הזה.',
+    back: 'חזרה למדור התפילה',
+    description: 'Una invitación a orar unos por otros y a mantener una vida de oración. La Palabra en Cápsulas.',
+    dir: rtl
+  },
+  ar: {
+    title: 'مواظبة الصلاة إلى الله',
+    intro: 'في كل يوم أربعاء وأحد، نصلي من أجل جميع المشتركين في LPC. نحن جميعًا بحاجة إلى الصلاة؛ وعندما نصلي بعضنا من أجل بعض، نساهم في جعل العالم أفضل. لذلك، صلّوا من أجلي أيضًا.',
+    button: 'نعم، أريد الصلاة من أجلي',
+    pageTitle: 'مواظبة الصلاة إلى الله — كلمة الله في كبسولات',
+    p1: 'في كل يوم أربعاء وأحد، نرفع الصلاة من أجل جميع المشتركين في LPC. في الحقيقة، نحن جميعًا بحاجة إلى الصلاة، وإذا صلّى بعضنا من أجل بعض، فسيكون عالمنا أفضل. لذلك، صلّوا من أجلي أيضًا.',
+    p2: 'ولأقوم بدوري، إذا أردتم أن نصلي من أجلكم، فما عليكم سوى كتابة بريدكم الإلكتروني في الرابط أدناه، وسنقوم بالصلاة. ولا تنسوا إرفاق مساهمتكم لدعم خدمة الكرازة والتعليم هذه.',
+    back: 'العودة إلى قسم الصلاة',
+    description: 'Una invitación a orar unos por otros y a mantener una vida de oración. La Palabra en Cápsulas.',
+    dir: rtl
+  },
+  hi: {
+    title: 'हमेशा परमेश्वर से प्रार्थना करते रहें',
+    intro: 'हर बुधवार और रविवार को हम LPC के सभी सदस्यता लेने वालों के लिए प्रार्थना करते हैं। हम सभी को प्रार्थना की आवश्यकता है; जब हम एक-दूसरे के लिए प्रार्थना करते हैं, तो दुनिया को बेहतर बनाने में योगदान देते हैं। इसलिए मेरे लिए भी प्रार्थना करें।',
+    button: 'हाँ, मैं प्रार्थना चाहता/चाहती हूँ',
+    pageTitle: 'हमेशा परमेश्वर से प्रार्थना करते रहें — कैप्सूल में परमेश्वर का वचन',
+    p1: 'हर बुधवार और रविवार को हम LPC के सभी सदस्यों के लिए प्रार्थना करते हैं। वास्तव में, हम सभी को प्रार्थना की आवश्यकता है और यदि हम एक-दूसरे के लिए प्रार्थना करें, तो दुनिया बेहतर बन सकती है। इसलिए मेरे लिए भी प्रार्थना करें।',
+    p2: 'अपना योगदान देने के लिए, यदि आप चाहते हैं कि हम आपके लिए प्रार्थना करें, तो नीचे दिए गए लिंक में बस अपना ईमेल पता लिखें; फिर हम आपके लिए प्रार्थना करेंगे। और सुसमाचार प्रचार तथा शिक्षा की इस सेवकाई के समर्थन में अपना सहयोग देना न भूलें।',
+    back: 'प्रार्थना अनुभाग पर वापस जाएँ',
+    description: 'Una invitación a orar unos por otros y a mantener una vida de oración. La Palabra en Cápsulas.',
+    dir: ltr
+  },
+  ru: {
+    title: 'Всегда молитесь Богу',
+    intro: 'Каждую среду и воскресенье мы молимся обо всех подписчиках LPC. Молитва нужна каждому из нас; молясь друг за друга, мы помогаем сделать мир лучше. Поэтому молитесь и обо мне.',
+    button: 'Да, я хочу, чтобы обо мне молились',
+    pageTitle: 'Всегда молитесь Богу — Слово Божье в капсулах',
+    p1: 'Каждую среду и воскресенье мы возносим молитвы обо всех подписчиках LPC. На самом деле, молитва нужна каждому из нас, и если мы будем молиться друг за друга, мир станет лучше. Поэтому молитесь и обо мне.',
+    p2: 'Чтобы внести свой вклад, если вы хотите, чтобы мы помолились о вас, просто укажите свой адрес электронной почты по ссылке ниже, и мы будем молиться за вас. И не забудьте приложить пожертвование в поддержку этого служения евангелизации и обучения.',
+    back: 'Вернуться в раздел «Молитва»',
+    description: 'Una invitación a orar unos por otros y a mantener una vida de oración. La Palabra en Cápsulas.',
+    dir: ltr
+  },
+  de: {
+    title: 'Immer zu Gott beten',
+    intro: 'Jeden Mittwoch und Sonntag beten wir für alle Abonnenten von LPC. Wir alle brauchen Gebet; wenn wir füreinander beten, tragen wir zu einer besseren Welt bei. Betet also auch für mich.',
+    button: 'Ja, ich möchte Gebet',
+    pageTitle: 'Immer zu Gott beten — Das Wort in Kapseln',
+    p1: 'Jeden Mittwoch und Sonntag beten wir für alle Abonnenten von LPC. Tatsächlich brauchen wir alle Gebet, und wenn wir füreinander beten, können wir zu einer besseren Welt beitragen. Betet also auch für mich.',
+    p2: 'Wenn Sie möchten, dass wir für Sie beten, geben Sie einfach Ihre E-Mail-Adresse über den untenstehenden Link ein; dann werden wir für Sie beten. Und vergessen Sie nicht, mit Ihrer Gabe diesen Dienst der Evangelisation und Lehre zu unterstützen.',
+    back: 'Zurück zum Bereich Gebet',
+    description: 'Una invitación a orar unos por otros y a mantener una vida de oración. La Palabra en Cápsulas.',
+    dir: ltr
+  },
+  ja: {
+    title: 'いつも神に祈る',
+    intro: '毎週水曜日と日曜日に、LPCの購読者全員のために祈っています。私たちは皆、祈りを必要としています。互いのために祈るなら、より良い世界づくりに貢献できます。どうか私のためにも祈ってください。',
+    button: 'はい、祈りをお願いします',
+    pageTitle: 'いつも神に祈る — カプセルに込められた神の言葉',
+    p1: '毎週水曜日と日曜日に、LPCの購読者全員のために祈りをささげています。実際、私たちは皆、祈りを必要としています。互いのために祈れば、世界はより良くなります。どうか私のためにも祈ってください。',
+    p2: '私にできることとして、あなたのための祈りを希望される場合は、下のリンクからメールアドレスを入力してください。こちらで祈ります。また、この伝道と教えの働きを支える献金もお忘れなく。',
+    back: '祈りのページに戻る',
+    description: 'Una invitación a orar unos por otros y a mantener una vida de oración. La Palabra en Cápsulas.',
+    dir: ltr
+  },
+  tr: {
+    title: 'Her Zaman Tanrı’ya Dua Etmek',
+    intro: 'Her çarşamba ve pazar günü LPC’ye abone olan herkes için dua ediyoruz. Hepimizin duaya ihtiyacı var; birbirimiz için dua ettiğimizde daha iyi bir dünyaya katkıda bulunuruz. Bu nedenle lütfen benim için de dua edin.',
+    button: 'Evet, benim için dua edin',
+    pageTitle: 'Her Zaman Tanrı’ya Dua Etmek — Kapsüller İçinde Tanrı’nın Sözü',
+    p1: 'Her çarşamba ve pazar günü LPC’ye abone olan herkes için dua ediyoruz. Gerçekten hepimizin duaya ihtiyacı var. Birbirimiz için dua edersek daha iyi bir dünyamız olur. Bu nedenle benim için de dua edin.',
+    p2: 'Ben de üzerime düşeni yapmak için, sizin için dua etmemizi istiyorsanız aşağıdaki bağlantıya e-posta adresinizi yazmanız yeterlidir; ardından dua edeceğiz. Ayrıca bu müjdeleme ve öğretim hizmetine destek katkınızı eklemeyi unutmayın.',
+    back: 'Dua bölümüne geri dön',
+    description: 'Una invitación a orar unos por otros y a mantener una vida de oración. La Palabra en Cápsulas.',
+    dir: ltr
+  },
+  el: {
+    title: 'Να προσευχόμαστε πάντοτε στον Θεό',
+    intro: 'Κάθε Τετάρτη και Κυριακή προσευχόμαστε για όλους τους συνδρομητές του LPC. Όλοι χρειαζόμαστε προσευχή· όταν προσευχόμαστε ο ένας για τον άλλον, συμβάλλουμε σε έναν καλύτερο κόσμο. Γι’ αυτό, προσευχηθείτε και για μένα.',
+    button: 'Ναι, θέλω να προσευχηθείτε για μένα',
+    pageTitle: 'Να προσευχόμαστε πάντοτε στον Θεό — Ο Λόγος του Θεού σε Κάψουλες',
+    p1: 'Κάθε Τετάρτη και Κυριακή προσευχόμαστε για όλους τους συνδρομητές του LPC. Στην πραγματικότητα, όλοι χρειαζόμαστε προσευχή και, αν προσευχόμαστε ο ένας για τον άλλον, θα έχουμε έναν καλύτερο κόσμο. Γι’ αυτό, προσευχηθείτε και για μένα.',
+    p2: 'Για να κάνω κι εγώ το μέρος μου, αν θέλετε να προσευχηθούμε για εσάς, απλώς γράψτε τη διεύθυνση email σας στον παρακάτω σύνδεσμο και θα προσευχηθούμε. Και μην ξεχάσετε να προσθέσετε την προσφορά υποστήριξής σας σε αυτή τη διακονία ευαγγελισμού και διδασκαλίας.',
+    back: 'Επιστροφή στην ενότητα Προσευχή',
+    description: 'Una invitación a orar unos por otros y a mantener una vida de oración. La Palabra en Cápsulas.',
+    dir: ltr
+  },
+  fa: {
+    title: 'همیشه به درگاه خدا دعا کنید',
+    intro: 'هر چهارشنبه و یکشنبه برای همه مشترکان LPC دعا می‌کنیم. همه ما به دعا نیاز داریم؛ وقتی برای یکدیگر دعا می‌کنیم، به ساختن جهانی بهتر کمک می‌کنیم. پس لطفاً برای من هم دعا کنید.',
+    button: 'بله، می‌خواهم برایم دعا کنید',
+    pageTitle: 'همیشه به درگاه خدا دعا کنید — کلام خدا در کپسول‌ها',
+    p1: 'هر چهارشنبه و یکشنبه برای همه مشترکان LPC دعا می‌کنیم. در واقع، همه ما به دعا نیاز داریم و اگر برای یکدیگر دعا کنیم، دنیای بهتری خواهیم داشت. پس لطفاً برای من هم دعا کنید.',
+    p2: 'برای انجام سهم خود، اگر می‌خواهید برای شما دعا کنیم، کافی است نشانی ایمیل خود را در پیوند زیر بنویسید تا برایتان دعا کنیم. همچنین فراموش نکنید هدیه حمایتی خود را به این خدمت بشارتی و آموزشی تقدیم کنید.',
+    back: 'بازگشت به بخش دعا',
+    description: 'Una invitación a orar unos por otros y a mantener una vida de oración. La Palabra en Cápsulas.',
+    dir: rtl
+  },
+  sv: {
+    title: 'Be alltid till Gud',
+    intro: 'Varje onsdag och söndag ber vi för alla som prenumererar på LPC. Vi behöver alla förbön; när vi ber för varandra bidrar vi till en bättre värld. Be därför också för mig.',
+    button: 'Ja, jag vill ha förbön',
+    pageTitle: 'Be alltid till Gud — Ordet i kapslar',
+    p1: 'Varje onsdag och söndag ber vi för alla LPC:s prenumeranter. Vi behöver alla förbön, och om vi ber för varandra kan vi få en bättre värld. Be därför också för mig.',
+    p2: 'Om du vill att vi ska be för dig kan du göra din del genom att skriva din e-postadress via länken nedan. Då kommer vi att be för dig. Glöm inte heller att bidra till stöd för denna tjänst inom evangelisation och undervisning.',
+    back: 'Tillbaka till avsnittet Bön',
+    description: 'Una invitación a orar unos por otros y a mantener una vida de oración. La Palabra en Cápsulas.',
+    dir: ltr
+  },
+  ko: {
+    title: '항상 하나님께 기도하기',
+    intro: '매주 수요일과 일요일에 LPC 구독자 모두를 위해 기도합니다. 우리 모두에게 기도가 필요합니다. 서로를 위해 기도하면 더 나은 세상을 만드는 데 보탬이 됩니다. 그러니 저를 위해서도 기도해 주세요.',
+    button: '네, 저를 위해 기도해 주세요',
+    pageTitle: '항상 하나님께 기도하기 — 캡슐 속 하나님의 말씀',
+    p1: '매주 수요일과 일요일에 LPC 구독자 모두를 위해 기도합니다. 사실 우리 모두에게 기도가 필요하며, 서로를 위해 기도한다면 더 나은 세상을 만들 수 있습니다. 그러니 저를 위해서도 기도해 주세요.',
+    p2: '제가 할 수 있는 일을 위해, 여러분을 위해 기도해 주기를 원하신다면 아래 링크에 이메일 주소를 적어 주세요. 그러면 여러분을 위해 기도하겠습니다. 또한 복음 전파와 가르침 사역을 위한 후원의 씨앗도 잊지 말아 주세요.',
+    back: '기도 섹션으로 돌아가기',
+    description: 'Una invitación a orar unos por otros y a mantener una vida de oración. La Palabra en Cápsulas.',
+    dir: ltr
+  },
+  pl: {
+    title: 'Zawsze módlmy się do Boga',
+    intro: 'W każdą środę i niedzielę modlimy się za wszystkich subskrybentów LPC. Wszyscy potrzebujemy modlitwy; modląc się jedni za drugich, przyczyniamy się do tworzenia lepszego świata. Dlatego módlcie się także za mnie.',
+    button: 'Tak, proszę o modlitwę',
+    pageTitle: 'Zawsze módlmy się do Boga — Słowo w Kapsułkach',
+    p1: 'W każdą środę i niedzielę modlimy się za wszystkich subskrybentów LPC. W rzeczywistości wszyscy potrzebujemy modlitwy, a jeśli będziemy modlić się jedni za drugich, świat stanie się lepszy. Dlatego módlcie się także za mnie.',
+    p2: 'Aby zrobić swoją część, jeśli chcecie, abyśmy modlili się za was, wystarczy wpisać swój adres e-mail w poniższym linku, a będziemy się modlić. Nie zapomnijcie też dołączyć swojej ofiary na wsparcie tej służby ewangelizacyjnej i nauczania.',
+    back: 'Powrót do działu Modlitwa',
+    description: 'Una invitación a orar unos por otros y a mantener una vida de oración. La Palabra en Cápsulas.',
+    dir: ltr
+  },
+  bn: {
+    title: 'সর্বদা ঈশ্বরের কাছে প্রার্থনা করুন',
+    intro: 'প্রতি বুধবার ও রবিবার আমরা LPC-এর সকল গ্রাহকের জন্য প্রার্থনা করি। আমাদের সবারই প্রার্থনা প্রয়োজন; আমরা যখন একে অপরের জন্য প্রার্থনা করি, তখন আরও সুন্দর পৃথিবী গড়তে সাহায্য করি। তাই আমার জন্যও প্রার্থনা করুন।',
+    button: 'হ্যাঁ, আমি প্রার্থনা চাই',
+    pageTitle: 'সর্বদা ঈশ্বরের কাছে প্রার্থনা করুন — ক্যাপসুলে ঈশ্বরের বাক্য',
+    p1: 'প্রতি বুধবার ও রবিবার আমরা LPC-এর সকল গ্রাহকের জন্য প্রার্থনা করি। সত্যিই, আমাদের সবারই প্রার্থনা প্রয়োজন। আমরা যদি একে অপরের জন্য প্রার্থনা করি, তবে পৃথিবী আরও সুন্দর হবে। তাই আমার জন্যও প্রার্থনা করুন।',
+    p2: 'আমার পক্ষ থেকে কিছু করতে, আপনি যদি চান আমরা আপনার জন্য প্রার্থনা করি, তবে নিচের লিংকে শুধু আপনার ইমেইল ঠিকানাটি লিখুন; আমরা আপনার জন্য প্রার্থনা করব। আর সুসমাচার প্রচার ও শিক্ষার এই পরিচর্যাকে সহায়তা করার জন্য আপনার দানের কথাও ভুলবেন না।',
+    back: 'প্রার্থনা বিভাগে ফিরে যান',
+    description: 'Una invitación a orar unos por otros y a mantener una vida de oración. La Palabra en Cápsulas.',
+    dir: ltr
+  }
+};
+function setLanguage(lang) {
+  if (!Object.prototype.hasOwnProperty.call(translations,lang)) lang="es";
+  const t=translations[lang];
+  document.documentElement.lang=lang==="zh"?"zh-CN":lang;
+  document.documentElement.dir=t.dir;
+  document.title=t.pageTitle;
+  document.querySelector('meta[name="description"]').setAttribute("content",t.description);
+  document.getElementById("page-title").textContent=t.title;
+  document.getElementById("intro").textContent=t.intro;
+  document.getElementById("paragraph-one").textContent=t.p1;
+  document.getElementById("paragraph-two").textContent=t.p2;
+  document.getElementById("prayer-button").textContent=t.button;
+  document.getElementById("prayer-button").href=prayerFormUrls[lang]||prayerFormUrls.es;
+  document.getElementById("back-link").textContent=t.back;
+  document.querySelectorAll("[data-lang]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.lang===lang)));
+  try { localStorage.setItem("lpc-language",lang); localStorage.setItem("user_language",lang); } catch(e) {}
+}
+document.querySelectorAll("[data-lang]").forEach(b=>b.addEventListener("click",()=>setLanguage(b.dataset.lang)));
+(function() {
+  const params=new URLSearchParams(location.search);
+  let lang=params.get("lang")||"";
+  if (!lang) { try { lang=localStorage.getItem("lpc-language")||localStorage.getItem("user_language")||"es"; } catch(e) { lang="es"; } }
+  setLanguage(lang);
+})();
+</script>
+</body>
+</html>
