@@ -24,8 +24,12 @@ body {
   box-shadow:0 4px 18px rgba(0,0,0,.07);
 }
 h1,h2 { font-family:Georgia,"Times New Roman",serif; color:var(--accent); }
-h1 { margin:0 0 10px; font-size:38px; line-height:1.2; text-align:center; }
-.intro { margin:0 0 25px; color:var(--muted); text-align:center; font-size:17px; }
+h1 { margin:0 0 20px; font-size:38px; line-height:1.2; text-align:center; }
+.intro { margin:22px 0 25px; color:var(--muted); text-align:center; font-size:17px; }
+.feature-image {
+  display:block; width:100%; height:auto; margin:0 auto;
+  border-radius:3px;
+}
 .tooltip-container { position:relative; display:inline-block; color:#06c; cursor:help; }
 .tooltip-text {
   visibility:hidden; background:#1a1a1a; color:#fff; text-align:center;
@@ -55,7 +59,10 @@ h1 { margin:0 0 10px; font-size:38px; line-height:1.2; text-align:center; }
 .content p { margin:0 0 22px; font-size:17px; line-height:1.85; text-align:justify; }
 .content p:last-child { margin-bottom:0; }
 .prayer-cta { text-align:center; margin:34px 0 32px; }
-.prayer-button { display:inline-block; width:min(100%, 650px); text-decoration:none; transition:transform .2s; }
+.prayer-button {
+  display:inline-block; width:min(60%, 390px); text-decoration:none;
+  transition:transform .2s; vertical-align:middle;
+}
 .prayer-button:hover { transform:translateY(-2px); }
 .prayer-button img { display:block; width:100%; height:auto; }
 .bottom-nav { padding-top:23px; border-top:1px solid #d9d9d9; text-align:center; }
@@ -72,42 +79,44 @@ html[dir="rtl"] .prayer-cta,html[dir="rtl"] .bottom-nav { direction:rtl; }
   .content { padding:22px 20px; border-left-width:4px; }
   html[dir="rtl"] .content { border-right-width:4px; }
   .content p { font-size:16px; }
-  .prayer-button { width:100%; max-width:650px; }
+  .prayer-button { width:60%; max-width:390px; }
 }
 </style>
 </head>
 <body>
 <main class="page">
-  <h1 id="page-title">Orando a Dios siempre</h1>
-  <p class="intro" id="intro"><span class="tooltip-container"><em id="intro-quote">También les refirió Jesús una parábola sobre la necesidad de orar siempre, y no desmayar.</em><span class="tooltip-text" id="intro-reference">Lucas 18:1</span></span></p>
   <nav class="language-selector" aria-label="Language selector">
     <button type="button" data-lang="es" aria-pressed="true">Español</button>
-<button type="button" data-lang="en" aria-pressed="false">English</button>
-<button type="button" data-lang="zh" aria-pressed="false">中文</button>
-<button type="button" data-lang="fr" aria-pressed="false">Français</button>
-<button type="button" data-lang="it" aria-pressed="false">Italiano</button>
-<button type="button" data-lang="pt" aria-pressed="false">Português</button>
-<button type="button" data-lang="he" aria-pressed="false">עברית</button>
-<button type="button" data-lang="ar" aria-pressed="false">العربية</button>
-<button type="button" data-lang="hi" aria-pressed="false">हिन्दी</button>
-<button type="button" data-lang="ru" aria-pressed="false">Русский</button>
-<button type="button" data-lang="de" aria-pressed="false">Deutsch</button>
-<button type="button" data-lang="ja" aria-pressed="false">日本語</button>
-<button type="button" data-lang="tr" aria-pressed="false">Türkçe</button>
-<button type="button" data-lang="el" aria-pressed="false">Ελληνικά</button>
-<button type="button" data-lang="fa" aria-pressed="false">فارسی</button>
-<button type="button" data-lang="sv" aria-pressed="false">Svenska</button>
-<button type="button" data-lang="ko" aria-pressed="false">한국어</button>
-<button type="button" data-lang="pl" aria-pressed="false">Polski</button>
-<button type="button" data-lang="bn" aria-pressed="false">বাংলা</button>
+    <button type="button" data-lang="en" aria-pressed="false">English</button>
+    <button type="button" data-lang="zh" aria-pressed="false">中文</button>
+    <button type="button" data-lang="fr" aria-pressed="false">Français</button>
+    <button type="button" data-lang="it" aria-pressed="false">Italiano</button>
+    <button type="button" data-lang="pt" aria-pressed="false">Português</button>
+    <button type="button" data-lang="he" aria-pressed="false">עברית</button>
+    <button type="button" data-lang="ar" aria-pressed="false">العربية</button>
+    <button type="button" data-lang="hi" aria-pressed="false">हिन्दी</button>
+    <button type="button" data-lang="ru" aria-pressed="false">Русский</button>
+    <button type="button" data-lang="de" aria-pressed="false">Deutsch</button>
+    <button type="button" data-lang="ja" aria-pressed="false">日本語</button>
+    <button type="button" data-lang="tr" aria-pressed="false">Türkçe</button>
+    <button type="button" data-lang="el" aria-pressed="false">Ελληνικά</button>
+    <button type="button" data-lang="fa" aria-pressed="false">فارسی</button>
+    <button type="button" data-lang="sv" aria-pressed="false">Svenska</button>
+    <button type="button" data-lang="ko" aria-pressed="false">한국어</button>
+    <button type="button" data-lang="pl" aria-pressed="false">Polski</button>
+    <button type="button" data-lang="bn" aria-pressed="false">বাংলা</button>
   </nav>
-  <!-- La imagen ora-por-mi.png se incorporará en cuanto se reciba el archivo original. -->
+
+  <h1 id="page-title">Orando a Dios siempre</h1>
+  <img class="feature-image" src="orad-unos-por-otros.jpg" alt="Orad unos por otros — Santiago 5:16">
+  <p class="intro" id="intro"><span class="tooltip-container"><em id="intro-quote">También les refirió Jesús una parábola sobre la necesidad de orar siempre, y no desmayar.</em><span class="tooltip-text" id="intro-reference">Lucas 18:1</span></span></p>
+
   <article class="content">
     <p id="paragraph-one">Cada miércoles y domingo elevamos oración por todos los suscritos de LPC. En realidad, todos la necesitamos y, si lo hacemos, tendremos un mundo mejor. Así que oren por mí también.</p>
     <p id="paragraph-two">Para hacer mi parte, si deseas que oremos por ti, solo escribe tu correo electrónico en el enlace de abajo y así procederemos a orar. Y no olvides adjuntar tu semilla de apoyo a este ministerio de evangelismo y enseñanza.</p>
   </article>
   <div class="prayer-cta">
-    <a class="prayer-button" id="prayer-button" href="https://forms.gle/ZsJjupodCgNczdTJ8" target="_blank" rel="noopener noreferrer" aria-label="Sí, quiero oración"><img id="prayer-button-image" src="ora-por-mi-es.svg" alt="Sí, quiero oración"></a>
+    <a class="prayer-button" id="prayer-button" href="https://forms.gle/ZsJjupodCgNczdTJ8" target="_blank" rel="noopener noreferrer" aria-label="Sí, quiero oración"><img id="prayer-button-image" src="peticion-de-oracion-boton.webp" alt="Sí, quiero oración"></a>
   </div>
   <nav class="bottom-nav">
     <a id="back-link" href="index.html">← Volver a Oración</a>
@@ -367,7 +376,7 @@ function setLanguage(lang) {
   document.getElementById("prayer-button").href=prayerFormUrls[lang]||prayerFormUrls.es;
   document.getElementById("prayer-button").setAttribute("aria-label",t.button);
   const buttonImage=document.getElementById("prayer-button-image");
-  buttonImage.src="ora-por-mi-"+lang+".svg";
+  buttonImage.src=lang==="es"?"peticion-de-oracion-boton.webp":"ora-por-mi-"+lang+".svg";
   buttonImage.alt=t.button;
   document.getElementById("back-link").textContent=t.back;
   document.querySelectorAll("[data-lang]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.lang===lang)));
