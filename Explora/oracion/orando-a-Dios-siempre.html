@@ -32,7 +32,7 @@ h1 { margin:0 0 10px; font-size:38px; line-height:1.2; text-align:center; }
 .tooltip-text {
   visibility:hidden; opacity:0; position:absolute; z-index:100;
   bottom:135%; left:50%; transform:translateX(-50%);
-  width:290px; max-width:80vw; padding:12px 15px;
+  width:max-content; max-width:80vw; padding:5px 9px; white-space:nowrap;
   background:#0F3661; color:#fff;
   font-family:"Inter",Arial,sans-serif; font-size:13px;
   font-weight:400; line-height:1.6; text-align:center;
@@ -55,7 +55,7 @@ h1 { margin:0 0 10px; font-size:38px; line-height:1.2; text-align:center; }
   font-family:Georgia,"Times New Roman",serif; font-size:17px; line-height:1.6;
 }
 .hero-image {
-  display:block; width:100%; height:auto; margin:0 auto 22px;
+  display:block; width:70%; height:auto; margin:0 auto 22px;
   border-radius:3px;
 }
 
@@ -72,7 +72,7 @@ h1 { margin:0 0 10px; font-size:38px; line-height:1.2; text-align:center; }
 .content p { margin:0 0 22px; font-size:17px; line-height:1.85; text-align:justify; }
 .content p:last-child { margin-bottom:0; }
 .prayer-cta { text-align:center; margin:34px 0 32px; }
-.prayer-button { display:inline-block; width:min(100%, 650px); text-decoration:none; transition:transform .2s; }
+.prayer-button { display:inline-block; width:70%; max-width:455px; text-decoration:none; transition:transform .2s; }
 .prayer-button:hover { transform:translateY(-2px); }
 .prayer-button img { display:block; width:100%; height:auto; }
 .bottom-nav { padding-top:23px; border-top:1px solid #d9d9d9; text-align:center; }
@@ -89,11 +89,11 @@ html[dir="rtl"] .prayer-cta,html[dir="rtl"] .bottom-nav { direction:rtl; }
   h1 { font-size:31px; }
   .title-verse { font-size:16px; margin:7px auto 15px; }
   .hero-image { margin-bottom:18px; }
-  .tooltip-text { width:260px; font-size:14px; }
+  .tooltip-text { width:max-content; max-width:80vw; padding:5px 9px; font-size:13px; white-space:nowrap; }
   .content { padding:22px 20px; border-left-width:4px; }
   html[dir="rtl"] .content { border-right-width:4px; }
   .content p { font-size:16px; }
-  .prayer-button { width:100%; max-width:650px; }
+  .prayer-button { width:70%; max-width:455px; }
 }
 </style>
 </head>
@@ -123,7 +123,7 @@ html[dir="rtl"] .prayer-cta,html[dir="rtl"] .bottom-nav { direction:rtl; }
   <h1 id="page-title">Orando a Dios siempre</h1>
   <p class="title-verse">
     <span class="tooltip-container" tabindex="0" aria-describedby="intro-reference">
-      <em id="intro-quote">“También les refirió Jesús una parábola sobre la necesidad de orar siempre, y no desmayar”.</em>
+      <em id="intro-quote">Jesús habló sobre la necesidad de orar siempre, y no desmayar</em>
       <span class="tooltip-text" id="intro-reference" role="tooltip">Lucas 18.1</span>
     </span>
   </p>
@@ -164,7 +164,7 @@ const prayerFormUrls = {
 const translations = {
   es: {
     title: 'Orando a Dios siempre',
-    intro: 'También les refirió Jesús una parábola sobre la necesidad de orar siempre, y no desmayar.',
+    intro: 'Jesús habló sobre la necesidad de orar siempre, y no desmayar',
     button: 'Sí, quiero oración',
     pageTitle: 'Orando a Dios siempre — La Palabra en Cápsulas',
     p1: 'Cada miércoles y domingo elevamos oración por todos los suscritos de LPC. En realidad, todos la necesitamos y, si lo hacemos, tendremos un mundo mejor. Así que oren por mí también.',
