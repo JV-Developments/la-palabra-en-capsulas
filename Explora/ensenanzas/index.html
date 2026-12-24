@@ -232,6 +232,12 @@ html[dir="rtl"] .back-home a{
 
 <section class="teachings">
   <article class="teaching">
+    <h2 id="christmasTitle">Navidad significa Nacimiento</h2>
+    <p id="christmasDesc">Una reflexión sobre el significado de la Navidad, el nacimiento de Jesús y el anuncio de su muerte en la Santa Cena.</p>
+    <a class="teaching-link" id="christmasRead" href="./navidad-significa-nacimiento.html">Leer →</a>
+  </article>
+
+  <article class="teaching">
     <h2 id="specificTitle">¡Sé específico!</h2>
     <p id="specificDesc">Una reflexión basada en el encuentro de Jesús con Bartimeo: expresa con claridad lo que necesitas y acércate a Dios con fe.</p>
     <a class="teaching-link" id="specificRead" href="./se-especifico.html">Leer →</a>
@@ -590,6 +596,8 @@ const EXTRA = {
  bn:{title:'স্পষ্টভাবে বলুন!',desc:'যিশু ও বার্তীময়ের সাক্ষাতের ওপর ভিত্তি করে একটি চিন্তামূলক শিক্ষা: আপনার প্রয়োজন স্পষ্টভাবে প্রকাশ করুন এবং বিশ্বাসের সঙ্গে ঈশ্বরের কাছে আসুন।',read:'পড়ুন →'}
 };
 
+const CHRISTMAS = {"es":{"title":"Navidad significa Nacimiento","desc":"Una reflexión sobre el significado de la Navidad, el nacimiento de Jesús y el anuncio de su muerte en la Santa Cena.","read":"Leer →"},"en":{"title":"Christmas Means Birth","desc":"A reflection on the meaning of Christmas, the birth of Jesus, and the proclamation of his death in the Lord’s Supper.","read":"Read →"},"fr":{"title":"Noël signifie naissance","desc":"Une réflexion sur le sens de Noël, la naissance de Jésus et l’annonce de sa mort dans la sainte Cène.","read":"Lire →"},"it":{"title":"Natale significa nascita","desc":"Una riflessione sul significato del Natale, la nascita di Gesù e l’annuncio della sua morte nella Cena del Signore.","read":"Leggi →"},"pt":{"title":"Natal significa Nascimento","desc":"Uma reflexão sobre o significado do Natal, o nascimento de Jesus e o anúncio de sua morte na Ceia do Senhor.","read":"Leia →"},"zh":{"title":"圣诞意味着诞生","desc":"关于圣诞节的意义、耶稣的诞生，以及圣餐中宣告祂的死的默想。","read":"阅读 →"},"he":{"title":"חג המולד פירושו לידה","desc":"עיון במשמעות חג המולד, לידת ישוע והכרזת מותו בסעודת האדון.","read":"קראו ←"},"ar":{"title":"عيد الميلاد يعني الولادة","desc":"تأمل في معنى عيد الميلاد وميلاد يسوع وإعلان موته في العشاء الرباني.","read":"اقرأ ←"},"hi":{"title":"क्रिसमस का अर्थ है जन्म","desc":"क्रिसमस के अर्थ, यीशु के जन्म और प्रभु भोज में उनकी मृत्यु की घोषणा पर एक चिंतन।","read":"पढ़ें →"},"ru":{"title":"Рождество означает рождение","desc":"Размышление о смысле Рождества, рождении Иисуса и возвещении Его смерти в Вечере Господней.","read":"Читать →"},"de":{"title":"Weihnachten bedeutet Geburt","desc":"Eine Betrachtung über die Bedeutung von Weihnachten, Jesu Geburt und die Verkündigung seines Todes im Abendmahl.","read":"Lesen →"},"ja":{"title":"クリスマスは誕生を意味する","desc":"クリスマスの意味、イエスの誕生、そして聖餐における死の告知についての黙想です。","read":"読む →"},"tr":{"title":"Noel Doğum Demektir","desc":"Noel’in anlamı, İsa’nın doğumu ve Rab’bin Sofrası’nda ölümünün ilanı üzerine bir düşünce.","read":"Oku →"},"el":{"title":"Τα Χριστούγεννα σημαίνουν Γέννηση","desc":"Στοχασμός για το νόημα των Χριστουγέννων, τη γέννηση του Ιησού και τη διακήρυξη του θανάτου του στη Θεία Ευχαριστία.","read":"Διαβάστε →"},"fa":{"title":"کریسمس به معنای تولد است","desc":"تأملی درباره معنای کریسمس، تولد عیسی و اعلام مرگ او در شام خداوند.","read":"بخوانید ←"},"sv":{"title":"Jul betyder födelse","desc":"En reflektion om julens innebörd, Jesu födelse och förkunnelsen av hans död i nattvarden.","read":"Läs →"},"ko":{"title":"크리스마스는 탄생을 뜻합니다","desc":"크리스마스의 의미, 예수님의 탄생, 성찬에서 그분의 죽으심을 선포하는 것에 관한 묵상입니다.","read":"읽기 →"},"pl":{"title":"Boże Narodzenie oznacza narodziny","desc":"Refleksja o znaczeniu Bożego Narodzenia, narodzinach Jezusa i głoszeniu Jego śmierci podczas Wieczerzy Pańskiej.","read":"Czytaj →"},"bn":{"title":"বড়দিনের অর্থ জন্ম","desc":"বড়দিনের অর্থ, যিশুর জন্ম এবং প্রভুভোজে তাঁর মৃত্যুর ঘোষণা নিয়ে একটি চিন্তামূলক শিক্ষা।","read":"পড়ুন →"}};
+
 function syncLanguageLinks(lang){
   document.querySelectorAll('a[href]').forEach(a=>{
     try{
@@ -622,6 +630,9 @@ function setLanguage(lang){
   document.getElementById("brand").textContent = t.brand;
   document.getElementById("title").textContent = t.title;
   document.getElementById("intro").textContent = t.intro;
+  document.getElementById("christmasTitle").textContent = CHRISTMAS[lang].title;
+  document.getElementById("christmasDesc").textContent = CHRISTMAS[lang].desc;
+  document.getElementById("christmasRead").textContent = CHRISTMAS[lang].read;
   document.getElementById("pastorsTitle").textContent = t.pastorsTitle;
   document.getElementById("pastorsDesc").textContent = t.pastorsDesc;
   document.getElementById("pastorsRead").textContent = t.pastorsRead;
